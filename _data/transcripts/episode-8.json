@@ -1,0 +1,2395 @@
+{
+  "source": "buzzsprout",
+  "turns": [
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 21.0,
+      "text": "Hey, Greg. What's going on, man?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 24.3,
+      "text": "All is good. How about you,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 25.8,
+      "text": "Pretty good. It's been a couple of weeks since we chatted last, 'cause you were out last week"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 31.8,
+      "text": "Yeah, yeah, two weeks. Two weeks because I was doing the roofing. life is crazy. The last two weeks is just unbelievable, we only have tiny stretches of good weather, so I always have to a- adopt my days for that to finally finish this body construction, and I'm still struggling with it. It just... Winter came early. Everything was delayed, and now it's a struggle. But it is what it is, and I can't do shit about it, so I have to"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 58.9,
+      "text": "What does, what does winter, I say in air quotes, what does winter mean for you guys there in the Azores?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 65.6,
+      "text": "victim of"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 66.2,
+      "text": "Yeah, rain"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 67.0,
+      "text": "which means you can't do much outside because it's always either muddy or, or wet, or it's raining. Like, you know, you can't be on the roof when it's raining"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 75.2,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 75.6,
+      "text": "it's slippery. You fall down, you break your leg or your neck even. And also wind, heavy"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 80.4,
+      "text": "Mm-hmm. Windy and rainy"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 82.1,
+      "text": "But it's not like every day. So normally what should happen until, like, January, we should have, like, two or three rainy days a week, and maybe one windy storm, like, every other week or every three weeks. And then from January to February it sucks. Sometimes you get, like, five rainy days a"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 100.6,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 100.9,
+      "text": "and two good days a week, and maybe you get a storm every week. But now this time it just came, everything came early. We had plenty of rain the last two weeks. It's just unbelievable. Now it's like five bad days and one"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 112.8,
+      "text": "Yeah. Yuck. Ugh, I, I feel you there. In, in Portland here it's, uh, we usually get... Our worst of the year is usually in December and January, uh, when it's just cloudy and drizzly and rainy, and we don't get any sun breaks usually, but it's, uh, it doesn't sound like it's as, as bad as it is there. We don't usually get storms. It's just kinda the rain hangs for a couple of months. But by February, it's starting to look brighter again, which is nice"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 140.5,
+      "text": "Well, it's, it is a bit"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 141.9,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 142.6,
+      "text": "Even, uh, uh, even, uh, is bad sometimes. And actually last year it was, last year it was bad even in June. Like the whole summer was not as good as it should be, and it's, it"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 154.1,
+      "text": "Climate change."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 155.5,
+      "text": "it Ah, I don't think it's gonna change. So that's what you would think, right? But then I talk to people who were born"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 162.5,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 162.9,
+      "text": "and they live here for 40 years, and they say it, it was always like this. They had years without summer, like absolutely zero summer for a year because of whatever. It's a tiny island. The ocean"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 174.7,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 175.6,
+      "text": "And I think El Niño, La"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 177.4,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 177.7,
+      "text": "has a massive effect on us. It's much bigger than on the continent because we are very"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 182.4,
+      "text": "Yeah. You guys are literally in the middle of the ocean, so it makes sense"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 186.6,
+      "text": "Yeah. Yeah, a little wind picks up somewhere few hundred kilometers from us. When it gets here,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 191.5,
+      "text": "It's going. Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 193.3,
+      "text": "It's like"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 194.0,
+      "text": "Well, good thing you're,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 194.9,
+      "text": "landmass"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 196.2,
+      "text": "g- g- good thing you're inside now, so, uh, we don't hear the wind and rain howling as we, uh, as we talk about today's episode. So that's good at least"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 204.2,
+      "text": "Today is nice. Today is nice, and the next two days is gonna be good, so I'm gonna working on the land this weekend and get some stuff"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 210.6,
+      "text": "Good. Good, good"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 213.0,
+      "text": "Yeah, and then because I missed last week, we didn't catch up on the conference. How was the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 218.6,
+      "text": "Oh my gosh, I was, uh... So for those who, who, who haven't been listening, I was at SF Ruby, San Francisco Ruby Conference last, uh, what was it? Like, Tuesday and Wednesday, uh, I was there, and it was, it was really, really great. Um, it was a sm- much smaller conference than, than Rails World, where we were a couple of months ago. There was, I don't know, 200, 300 maybe, uh, folks attending the SF Ruby Conference. Um, uh, Amanda Kinney, Irina, and the whole team at Evil Martians put on a great conference. Uh, it was, uh, in a venue called SF Jazz, kind of, uh, in the heart of, of downtown San Francisco, not too far off Market Street. And it was, uh... Saw a lot of folks, a handful of folks from, who I also saw at Rails World, and so it was a good chance to connect with them."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 268.9,
+      "text": "And the vibe was really upbeat, and it was, it was a perfect sized conference, uh, for those that I've com- compared to those that I've been to. So it was really, really great"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 281.7,
+      "text": "I saw your tweet, \"Do you wanna go to the meetup now?\" Because"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 284.8,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 285.7,
+      "text": "much you like"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 286.7,
+      "text": "Yeah, so it was, um, so I live up in Portland, and it's only about an hour 45 flight down to San Francisco. And, uh, so SF Ruby, they do meetups every, I think it's every month, um, where they get together for two, two and a half hours or whatever on a, a weekday night and, you know, talk about tech and have speakers and all that kind of stuff. And, you know, it got me thinking because it's relatively easy for me to get down there. Um, and s- a couple of the airlines have basically daily commuter-type flights where you can, uh, you can leave in the morning and be home by the evening time. And I thought, \"Man, maybe I could go down there for a day and just work from a coffee shop and, or connect with some people and, uh, go to the meetup and be home by the evening.\" And the flights are relatively, uh, reasonably priced and all that. And so, yeah, with, uh, the energy I came out of from, from that conference, I thought, \"I might do that again.\""
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 336.8,
+      "text": "'Cause I've done that maybe two or three times where I've gone down to San Francisco and come home in the same day. Um, and, uh, yeah, so I'm, I'm scheming on when I might do that. I might, I think i- in all honesty, I might actually end up staying a night, uh, because the, the meetup goes until 8:00 or 8:30 or something like that, and the last flight out back to Portland leaves at around 8:30. So I'd have to leave earlier to get back to the airport and all that kind of stuff. So I might, uh, find a cheap h-"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 367.0,
+      "text": "sister's"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 367.5,
+      "text": "cheap hotel and, and just take the first, first flight out in the morning or something like that"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 372.8,
+      "text": "You don't need the hotel if the flight is early, then you can just have a long night"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 376.2,
+      "text": "Oh, goodness."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 377.1,
+      "text": "go back,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 378.2,
+      "text": "I..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 378.4,
+      "text": "the airport in the morning."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 380.1,
+      "text": "Whew"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 381.5,
+      "text": "to EuroCUI in Portugal one night. We were out till, like, 5:00"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 386.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 386.5,
+      "text": "the first night. I, yeah, first night of the conference, I got back to bed at 5:00 AM. Everything was already closed. We are talking on the embankment. There was, uh, some waterside, and we were just sitting down there with some guys and chit-chatting till"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 399.1,
+      "text": "I, I believe it. I believe it. See, I was trying to make this like a, a work day though, Greg. I didn't wanna make it like a, a- an extreme thing. So yes, I could stay out until 5:00 AM and go catch that early flight back to Portland, but ugh, I'm too old to do that too often, man. I can... I gotta save those for, like, once a year kind of a thing."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 419.5,
+      "text": "How long is the flight"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 420.8,
+      "text": "about an hour 40, hour 45, I think. Um, so it's, uh, it's, it's relatively quick, in your same time zone, all that kind of stuff. Um, so yeah. So we'll see. I,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 435.6,
+      "text": "always,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 436.2,
+      "text": "if it happens"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 437.9,
+      "text": "I always tell conference organizers that when, whenever there's a big conference, they should start to sell their tickets at the week after the other conference because everybody high on the conference energy, they're like, \"Oh, yeah, I'm gonna go to more"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 450.4,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 451.7,
+      "text": "Like it's easy to convince someone to book the next one immediately after a good experience"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 456.4,
+      "text": "true. Yeah, so going down to SF Ruby was great. Um, lot of great speakers there. I, I, I spent honestly most of my time out in the hallway track, um, and, and only hopped into a handful of talks. But one thing I really liked about, uh, the way they had it set up there was literally in the hallway, kind of behind, uh, the doors that went into the auditorium, they had TVs so you could see the, like, live and the pr- they were producing it really well. Um, I don't know if it was, like, an in-house production crew or if it was... I think some of the folks might have been from the Evil Martians team, but they were, like, producing it live, so you could see the slides, and then they did the speaker, this camera angle, that camera angle. So you could just sit in the hallway, and they had the audio going over the speakers in the hallway. So you could sit in the hallway and chat and, and still kind of see what was going on in the talk, which is r- like, the best of both worlds, right?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 507.1,
+      "text": "Um, so, uh, so it was great. I really liked that part of it"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 512.2,
+      "text": "Yeah, that sounds actually pretty"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 513.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 513.8,
+      "text": "because then you are not bothering anybody with your"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 516.2,
+      "text": "Exactly"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 517.4,
+      "text": "you can still... If you hear something, you can just pause and then pay attention, and then maybe just discuss whatever"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 523.0,
+      "text": "Totally. Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 524.2,
+      "text": "good"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 524.5,
+      "text": "Yeah. It was, it was great. Um, and there was a good number of folks as, as usual out in the hallway hanging out and catching up. Um, but I- this is a trick I learned from you when we chat- chatted in Rails World. You said, \"I spend most of my time in the hallway. I never go to the talks.\" And, um, so I, uh, I took that to the heart, and, uh, took that to heart and, um, and, and spent my time out there in the hallway. So that was good. Um, let's see. Who gave some good talks that were, um, kind of the highlights for me? Um, Irina gave a great opening, opening keynote talking about Rails and, and, and, and using, uh, Ruby, uh, for, for, for making things these days. You know, coming out of, uh, coming out of Rails World, there is... Everybody's thinking, \"Oh, my gosh. Rails is dead. What's going on?\""
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 569.7,
+      "text": "But, uh, it, uh, it was kind of the opposite energy of that, so it was really great to, to have that. Uh, Rosa Gutierrez from 37signals give her... gave a great talk, um, about SolidQ and kind of the history of that, where it's gone, where it's going. Um, and, uh, let's see."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 589.0,
+      "text": "talk, I saw one, one slide of that talk which I really liked. Somebody posted on Twitter, which was, \"So you don't review your code? Show me"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 597.1,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 597.6,
+      "text": "uptime,\" or"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 598.3,
+      "text": "Yeah. So,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 599.3,
+      "text": "Like"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 599.6,
+      "text": "so Linus' famous quote is from a long time ago was, uh, \"Talk is cheap. Show me the code.\" And, uh, she, she took that and, and flipped it and said, \"Code is cheap. Show me your uptime"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 614.7,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 615.2,
+      "text": "uh, I tweeted, I tweeted a picture of that, and I know a few other folks did too. Um, which, yeah, I like that. That was kinda cheeky"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 623.3,
+      "text": "Yeah, but that's the reality actually, because I think if you start to ship without thinking, then you will end up with a lot of issues,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 630.8,
+      "text": "We look at, look at what happened this week, uh, in the United States. We literally, our uptime was gone because of all the planes. I don't know if you heard about it, but all the planes in the US were grounded for like a day or I don't even know how much it was. It was actually right at the end of, uh, the conference. So I actually left."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 649.5,
+      "text": "people stuck"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 650.2,
+      "text": "so a bunch of people were, were stranded in San Francisco for like a day or two or three, um, because of, I don't know what the technical issue was. I actually didn't, didn't look into it, but, uh, some sort of an issue that I'm sure in some way is related to, uh, a, a lot of, uh, the fact that we're writing code so quickly these days. Let's just say that."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 670.5,
+      "text": "Wipe coding. I think of what I've saw, but maybe I'm wrong, but I saw is they were blaming it on, uh, some, uh, increased traffic, and they couldn't handle like 1,000 requests per second or something, which is like, are you kidding?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 684.4,
+      "text": "That's not a lot, yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 688.7,
+      "text": "app, whatever is the organization, right?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 691.4,
+      "text": "Yeah, I wouldn't think so. But, uh, yeah, so uptime, that's the, that's the new, that's the new, the new monitor, the new, the new benchmark. Uh, which, yeah, I think it kind of makes sense 'cause we're seeing a lot of these outages in, in, in all sorts of, uh, areas of, of the tech world these days. Um, heck, there was a few big, uh, critical vulnerabilities this week in, um, uh, was it in, in Rails or was it, was it in Ruby? Um,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 718.6,
+      "text": "Zrób je"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 719.1,
+      "text": "yeah. I,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 721.5,
+      "text": "It will be, but I'm a bit, I'm a bit torn. I didn't look into the details, so I'm just talking out of my ass here. But recently, these vulnerabilities, of them are so overblown. It's like they are critical, but it's super hard to exploit it. Like there was one for NGINX as well, and it's a critical, but it's super difficult to exploit that stuff. And we had issue like this before, and I really like I, I don't know, everything is, is, is shifted. So like two years ago, was a CVE. The researcher had to fight for people to take it seriously. Nobody wanted to take anything seriously. Like, \"Oh yeah, we don't care.\" Really good-- Um, not-- This was more than five years ago. Uh, 2015, I think, this mass assignment, um, uh, strong parameters is, uh, was not in Rails"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 769.8,
+      "text": "Okay"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 770.3,
+      "text": "was this, uh... We don't know about this story, but it's a really interesting"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 773.3,
+      "text": "Let's, let's hear it"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 774.3,
+      "text": "guy called Egor, Egor Homakov. I think he's a Russian guy. He was actually like maybe 18 years old or 19, really young back then, then he sent a report to the Rails core team that, \"Hey, this mass assignment thing is pretty dangerous because I can set the foreign keys in the request and then hijack records.\" And they said, \"Oh yeah, nah, no experien- no experienced Ruby developer would do this in any, any application.\" So they just didn't give a shit, and then he said, \"Okay, I'm gonna prove my point.\" You know what he did? on to GitHub, and he started to comment in the name of DHH, because he just set, you know, when you create the comment, you set the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 811.0,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 811.9,
+      "text": "to DHH user ID, and he was like, \"Hey, this is me talking instead of"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 817.2,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 817.8,
+      "text": "And then they... Seriously. Then they, they banned him from GitHub, and then they realized, okay, actually this is an issue. He's right, and they fixed it, and they buried the hatchet. He found a few more issues in Rails, which was fixed. So it actually at the end, I think it, he also founded his company, so it turned out to be really"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 834.5,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 835.0,
+      "text": "at the end. But that just shows that this was the situation back then. Nobody wanted to take any serious issue seriously, and people had to fight for it just to get a bloody fix for issues that were, were serious. And now everything is bloody overblown. Like the last couple of months, every... Even issues which are really hard to exploit are like, \"Oh yeah, this is the end of the world. It's a two shell.\" on, it, it's not a two shell if you, if you need to spend like a really... If you need a lot of luck and everything to get this memory, uh, issues to exploit it, it's just, it's not, uh... I think a lot of them are overblown. I didn't look into the details of the Ruby ones. There is one which sounds scary because it's on the up case method,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 876.9,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 877.3,
+      "text": "or down case, of those, which is like that's, that's really common used, commonly used in every Rail... Probably it's in, actually it's in Rails in many places. So that would be probably easy to trigger, to exploit, but I think that's also a memory issue, and memory issues are not easy to exploit. So you can trigger a, an"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 897.0,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 897.4,
+      "text": "but to get an actual remote shell, it's not always easy, because you need to figure out the size of the, of the buffer. You can overflow and everything. It's... I haven't done memory exploits for a long time, but I learned a lot about that when I did my penetration exam, penetration testing exam, and it's not an easy thing to do,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 915.6,
+      "text": "Do you think though that, that... So I, I hear what you're saying that, you know, five years ago it was, like, way harder to, like, get people to take these things seriously, these kind of exploits and vulnerabilities, and now seems like every day it's like there's a new one that comes out, and oh my gosh, it's the end of the world. And you're right that, that they're probably not as, quote, \"serious.\" They're, they're way more kind of fringe and niche. But what about the fact that we've got agents now and, and it's not you or me actually trying to manually go in and hack and do this? We can say, \"Hey, agent, run a loop. Spend your time, spend your tokens to get it.\" So it... while it's not as, like, obvious and it's a little more buried of a, of a, of a vulnerability, do you think that the fact that we've got agents who can work tirelessly to try to get to these things, is that an issue that makes them a little bit more critical, if you will?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 968.6,
+      "text": "It, it speeds up everything, but still, if you need to find the size of the heap you can overflow, you need to send a bunch of payloads, and it's, it's not always easy, and you might not find one because of whatever circumstances. And also, a lot of these issues are critical if all of the prerequisites are in place, and it's just n- in most real-world applications, they are not. For instance, we... There was the Trilogy issue. I wrote a blog post about it, and somebody-- Because I-- Initially I said, \"Hey, this issue doesn't looks too serious.\" And then I got some slack from one of the Rails maintainers, and he said, \"Oh yeah, it's actually... I saw the, the payload. They submitted the, the, uh, an exploit with the bug report, and it's super easy to exploit this, and, uh, pretty much every application is vulnerable.\""
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1016.8,
+      "text": "So I dug deeper, and then I found out, in some sense, he's right, I missed something, so it, it was much easier. But still, exploit that issue, you need to have a s- a SQL query in your application where you use escape on two parameters. So if you just have a query where you have one slot with"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1034.9,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1035.7,
+      "text": "you can't ex- You have to have two at least. I don't actually do any test what if it's three, because maybe even then it fails. Maybe it's only works if you have two slots. I think it has to be either two or four because you alway- you always need"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1049.2,
+      "text": "So a very specific case"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1052.2,
+      "text": "Exactly. So you need to have one such SQL query in your application. I'm not saying it's not serious if you have those"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1058.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1058.4,
+      "text": "course, it's serious because I can get a blood shell, and, and then it's game over, basically. I have full access to everything. But you need to have those circumstances. How many-- I wonder how many real-world Rails application doesn't use parameterized SQL queries, it uses escape in spots in a s- in a SQL query, and how easy it is to find that one bloody SQL query in an application, even if you use agents. I don't think it's that easy, to be honest."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1086.3,
+      "text": "I hear you and, and I"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1087.6,
+      "text": "agent, I use LLMs for security. You know how many false positives they give and how many times it... And you know what? It's actually, it's, it's getting worse, to be honest. Because earlier, the false positives were like, \"Ugh, this is rubbish. Come on.\" But recently I just get false positives which are so fucking confident, and even to me, I'm like, \"Yeah, this is actually a real issue,\" and then you spend ages to verify it, and then you realize, \"Fuck, this is just bullshit.\""
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1115.6,
+      "text": "Tell us how you really feel, Greg."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1117.0,
+      "text": "bit"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1117.7,
+      "text": "Tell us how you really feel."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1122.6,
+      "text": "Yeah, actually, that, that, that's, that's the thing. It's, it's, uh, and I'm still n- not entirely sure that they save time in the long run, to be honest. But as I, I told you this before, I think this is like bloody gambling."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1135.4,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1136.6,
+      "text": "Sometimes you get a lot of lucky hits, and sometimes you get the-- Maybe, maybe the reason I'm saying this because last two weeks I had a lot of, of shit results. The week before I had good"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1148.5,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1149.1,
+      "text": "I, I would have said the opposite. But it's, it's, it's not always the same, and I'm, I'm not 100% sure that in the long run they save time. I don't know. Probably they do actually, because now it's even hard to estimate how, how much would something ta- how long would something take without an agent."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1166.3,
+      "text": "Yeah. But, you know, on,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1167.9,
+      "text": "now"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1168.2,
+      "text": "on, on the flip side of that, you know, it's, it's some of these vulnerabilities might be getting, like you said, kind of blown out of proportion because they're, they're really, really not that common and they're really hard to, to... It's unlikely people would have these situations in their applications. But on the same token, on the other side of it, it's real easy to, to fix them, you know, for, from us as, for our, from, from our side."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1190.2,
+      "text": "course."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1191.3,
+      "text": "for, for, for..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1192.0,
+      "text": "everybody should"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1192.8,
+      "text": "so just, we ju- just fix them, you know? Uh, I didn't even, for example,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1196.8,
+      "text": "but"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1197.2,
+      "text": "shout out to Chris Oliver, uh, because he sent an email out to everybody that, I think it's, I imagine to everybody that uses Hatchbox, which I have some applications on Hatchbox, and he said, \"Hey, everybody,\" or, \"Hey, Joel. Uh, this vulnerability came up,\" blah, blah, blah, blah, blah, and then, \"Here's a link.\" I literally copied the text of that email, gave it to my agent and said, \"Run through all my apps and fix this,\" and it did. So, you know, it was literally a copy and a paste and, and go. Um, redeploy, push to main, all that kind of stuff, and, uh, uh, so super easy to fix. So, uh, somebody else in a, in one of the chat groups I'm in, um, uh, a Ruby users group here in Portland, uh, Jared Moody, I think it was, said something to the effect of he set up, uh, like, a- an auto trigger system so when these CVEs and type things come in, his agents will, will get them and just automatically to work and start patching, which out- made me think that's, that's what we're gonna start to need to do."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1255.8,
+      "text": "Because otherwise, it's gonna become, uh, a chore, a, a, a b- a relatively big chore to every couple of days copy and paste even the stuff into your agent and tell it to go do it. It should be automatic, right? You know, um, un- until somebody injects something, uh, m- maleficent in a CVE, and then that CVE automatically gets a... Oh, my gosh, it's a chicken and an egg. It's a, a cat and a mouse. It's, it's cops and robbers"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1286.5,
+      "text": "Yeah. The, the whole CVE system is broken actually at"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1289.9,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1291.1,
+      "text": "to get CVE number, it takes too long because they are overwhelmed. But it's, yeah, if you get a security release. But I think it's, it's pretty simple, and you should, you, you should trust those sources. For instance, the, the Ruby security feed. you should trust that source,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1308.0,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1308.3,
+      "text": "don't think anybody would publish prompt injection there. So you could just set up a cron job to trigger an agent, check it every, let's say, four times a"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1316.2,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1317.4,
+      "text": "every six hours, and if there is a security release, just create an update, push a pull request, even merge it if the tests pass,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1324.6,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1325.4,
+      "text": "it's"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1326.0,
+      "text": "Yeah, that seems reasonable to me. Um, you need- We have to have some level of trust in our world. Um, e- eventually you have to, you have to trust. You have to have trust somewhere. If you don't, uh, the world becomes anarchic and then, uh, that's another story"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1344.3,
+      "text": "I had an interesting interaction about this with someone on Twitter actually today, yeah. He said, \"Oh yeah, the new Rail CVE is out, and I just moved my last bit, bit of Ruby thing to go, so I'm over with Ruby,\" or something, something along those lines. So I just say to the guy, \"Hey, now you are safe because Go never had any CVEs, right?\" Which is"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1366.3,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1369.6,
+      "text": "in reality. I actually checked it later, and it had even more this year. So Rails had nine sec- uh, Ruby had nine, uh, security releases, and Go had 11 or 10, I think, or something. But that's not the point. And he said, \"Oh yeah, but I just decreased my whole other attack surface because I killed a lot of dependencies, and now everything's in-house. I don't need to worry about all these, uh, CVEs and security issues.\" But I think that's actually a very silly attitude because... So now you move that dependency in-house, right? And let's say it's a dependency which has... Well, that is a really good, really good example, but I can't talk about it because they haven't fixed it yet. Once the fix is out, I will, I will tell you the details because I think that really shows that maybe it's silly to kill all of your dependencies."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1416.6,
+      "text": "So let's say this, this is a dependency which has multiple open source implementations, right? We have a pla- plenty of tools like, uh, in Rails, if you want to have tags on a model, there are active_tagga- taggable, taggable, whatever. There are, like, five, six gems which"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1432.9,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1433.1,
+      "text": "same thing, right? But maybe that's a bad example, but, uh, I, I think it will get the point across. Somebody, one of those has a vulnerability. The, the maintainer fixes it, pushes the release, and then maybe even he will reach out to the maintainer of the other gems, \"Hey, I had this issue, and I think you might have the same problem,\" because it's very specific to what that gem does, right? Or the other maintainer will say, \"Oh, my kind of competitor...\" There is not, like, competition in these things, but the other guy, somebody had this issue, maybe it affects my thing as well. So they fix it, and everybody who uses that gem or that, that dependency, they will also get the update. But actually, it's even better. Better example, like web servers. So n- somebody finds a new novel exploit for one of the web servers, Nginx, Apache, whatever."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1481.4,
+      "text": "And then maybe the same issue, Apache, it's an Apache issue. Maybe the same issue exists in Nginx. But when the CVE for Apache was published, the Nginx maintainers realized, \"Oh, shit, I might"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1492.1,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1492.5,
+      "text": "issue.\" So they will also look into it, and they will fix it on their end. They will release a new version. But if you move everything in-house, you are not even gonna know"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1500.6,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1501.2,
+      "text": "because you don't follow any security feeds anymore, so you just don't give a"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1504.3,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1504.8,
+      "text": "And then your in-house implementation will have that"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1507.3,
+      "text": "Ja."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1507.8,
+      "text": "without you even knowing it."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1509.6,
+      "text": "Altså"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1510.1,
+      "text": "And I'm telling you, you will be even hacked without knowing about it because there are a lot of hacks when people"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1516.4,
+      "text": "silent,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1517.1,
+      "text": "it. They"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1517.5,
+      "text": "silent failure."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1518.5,
+      "text": "it?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1519.3,
+      "text": "No, go ahead"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1520.5,
+      "text": "Not a cyber killer, but they just extract your database and they-- nobody's gonna tell you. Why would they? And they just use the data. They sell it. Maybe in a year or so, you will realize that your database got leaked because it's up for sale on the dark web, or because, uh, maybe someone launches a phishing campaign against your users, and then many of your users complain that, \"Hey, somebody knows the details of my information stored on your website,\" or stuff,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1544.9,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1545.2,
+      "text": "that. And usually, that's how you notice. Nobody's going to just delete your database or do any destructive actions to just cause you a headache. They will try to make money. That's how cyber criminals operate these days. They are after financial gains"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1561.8,
+      "text": "It's a really good point, um, that when you get, to get hacked or to get exploited by some sort of vulnerability doesn't always mean end of days, you know, uh, ransom notes and, and, and deletion of data and websites that are crashing. They're just gonna come in, steal your jewels, and walk out, and, and, and you're never gonna know they're gone because they just took a copy of your jewels. And like you said, then they sell that for money, and then, and, uh, and then there you go. So that's a really good point, um, that,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1593.4,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1594.1,
+      "text": "uh... And that's an advantage of all, all these open source and, and community type, uh, projects and situations where we've got a, a community of folks working on them, uh, to, to watch out for things. Whereas if it's just you doing your own thing, uh, yeah, you, you don't have enough, enough eyes or hours in the day to, to keep a, a watch on what's going on out there. That's a really good point"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1617.7,
+      "text": "Yeah, but how much easier it is to upgrade your Ruby and up- or update the Rails because there is a security is then noticing something in your logs, something"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1627.7,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1628.1,
+      "text": "then trying to figure out what the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1629.5,
+      "text": "What a headache that would be"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1631.3,
+      "text": "to create the patch yourself. Now you can say, \"Oh yeah, I'm just gonna let my agent to crank on it,\" right? But what if your agents can't figure it out? What if you have to actually dig into the code and figure it out, or your agent le- leads you down the wrong rabbit hole?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1643.9,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1644.6,
+      "text": "I think it's, it's still a, a very fortunate position to be relied on someone else's work with open source,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1652.5,
+      "text": "for sure"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1653.2,
+      "text": "who's actually specialized in that thing, and they will handle it. I don't need to worry about the database adapter because somebody, s- somebody who actually loves to do that and focus on that will make sure that the one I use is fine. And if there is a security issue, the fix is actually a proper fix. So I don't even need to think about those things. I just need to update dependency"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1673.3,
+      "text": "know, when you put it in that, in that, in that way, it's, it's gold, man. It's, it's... You've got a c- you've got a, a group of people building and working and making your software for free. You know? It's, it's... I mean, we're all contributing too."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1687.8,
+      "text": "building blocks."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1688.5,
+      "text": "Yeah. You know? But, uh, you know, when you... The same thing happens when you buy a, a product from, uh, Microsoft, let's say. You, you buy their applications. They got a team to, to, to make them secure and, and fix things that come up and, and, and patch vulnerabilities and all that kind of stuff. But you're paying them by your monthly subscription to use Office or PowerPoint or whatever, you know? But with these other things that we're using for our, our, our work, uh, they're free, so to speak, and, uh, and you're getting just as great of a benefit of the community behind it to, to keep it safe and secure, which, I don't know, something the way you said that right there just really, uh, just gave me a moment of great appreciation for, for the open source community and, and, uh, and what we've got with that"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1732.8,
+      "text": "Yep. Yeah, I think it's, it's great, and it really saves you time. And I think killing your dependencies might not be the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1739.0,
+      "text": "Yeah. Sounds good in theory, but"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1740.7,
+      "text": "know, of course, you shouldn't have a dependency. That is, that is the other, that is of- also the other side of the spectrum. But what people used to do in the Node.js world is that you have a dependency for everything. Like, uh, uh, what was it? I think it was like, uh, oh, something silly. I don't remember the name of that, uh, that dependency, but that was something which is like, like if you would have an extension just to do up casing or down casing."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1764.5,
+      "text": "Too much"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1765.3,
+      "text": "like that. Um, what was it? What... I, I don't remember what was it, but that was like a very silly example of this in Node.js. They had, like every little thing had its own, uh, Node.js"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1775.6,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1776.1,
+      "text": "is like, that's the other end of the spectrum, which is like, come on, you can just write two lines of code, and you have the same functionality. Why"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1782.8,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1783.4,
+      "text": "a dependency"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1784.4,
+      "text": "that's just lazy almost."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1785.7,
+      "text": "sense."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1787.3,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1788.0,
+      "text": "Yeah, for small things, of course, you don't need dependencies, but for larger things, I think it's I think, think maybe a good way to approach that is if y- if you can fit it in a file and a few, let's say under 100 lines, then maybe you don't need a dependency."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1804.6,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1805.1,
+      "text": "But if you need something more complex than that, then, and if it's something w- which you can outsource to, then you should do that probably, and let someone else deal with the, the headaches and the specifics, somebody who actually an expert on, on that"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1819.2,
+      "text": "Yeah, it's true. I try to, when I, when I'm building things, I try to have as few dependencies as possible to, to keep it simple and keep it as, as, as simple as possible. But yeah, there's times when it just makes sense to not roll your own whatever it is and, and just use the, use the gem. Just, just use the gem. Somebody else has done the work already. You don't need to create the wheel again"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1840.1,
+      "text": "Yeah, definitely. Definitely. Yeah, and how, how was the job hunt at the conference? Did you have much luck talking to prospective employers?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1850.2,
+      "text": "So I made some good connections there. It was, uh, didn't, didn't get any direct interviews out of it. Uh, filled out some forms. Um, because it was a smaller conference compared to Rails World, there was just fewer booths and, and, and vendors and that kind of stuff, and just people in general. Um, but, uh, did make some really great connections with some folks, um, that I'm hoping can help, um, help me down that path towards finding a, a position. Um, so really what it did was it helped me strengthen some of the connections I had made at Rails World and have made over, over Twitter and X and all that kind of stuff. Um, and so yeah, nothing directly has come from it, but I'm still working hard. And, and one thing I've started to do a little more openly, um, you, you may have noticed it on, on X, is just being open about the fact that I'm looking for work now."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1898.0,
+      "text": "Um, I, I feel that there's a lot of people out there who are looking for work. Uh, I, I learned this at the conference. There's a, a, you know, a lot of people looking for work, which, A, seems crazy to me, especially for folks who are in that senior and up level, uh, of, of experience, because just the SF Ruby job board alone had, like, 200 jobs, um, from, from, from great companies, uh, for, for Rails-type stuff and Ruby-type stuff. Um, less so for the, for the, the lower end of experience, but, um, uh... Where was I going with that? Um, man, I lost my train of thought there. But anyway, the, uh, the... It was great to"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1940.8,
+      "text": "Well, you are talking about that people should share that they"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1943.6,
+      "text": "Oh, yeah. Yeah. So I've started to share. Thanks. I started to share that, that, \"Hey, I'm looking for work, and if you know somebody who's got something, hey, throw it my way.\" Uh, because it feels like people aren't talking about that, at least publicly. It seems almost taboo. I'm making that word up, that's my own word there, that it seems that way because at the conference, I talked to probably seven or eight or nine people who were looking for work, many of them in the mid to senior range. And I'm thinking, \"How are you looking for work? There's so many jobs out there.\" I'm on the lower end of the experience level, um, so for me it's, it's a challenge to find roles that might be a better fit. But I'm, I'm talking about it now, and I'm, I'm sharing that just to, to be candid and honest. And I don't think it's, uh I think it feels like folks have looked at that as kind of a, a thing you don't talk about in public maybe."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 1991.2,
+      "text": "Kind of like you don't talk about how much money you make in your job in public, 'cause that's a, a no-no type thing to do. But I said, \"Forget that, man.\" This community that we live in, uh, with Rails and Ruby and, and, and all that is, is great, so I'm just gonna be polite and say, \"Hey, I'm looking.\" I'm not out there, like, spamming everybody's feeds and everything. But, uh, yeah. So I've put that out, and I've got a, a great handful of reshares of some of my posts on, on, on X. And, um, um, the number one thing I learned from my mentor, uh, Matt Robinson, a fellow Rubyist here in Portland, a couple of years ago, uh, who I met through the, uh, first Ruby Friend program, uh, put on by Andy Croll, so thanks to Andy for that, um, was, what I learned from Matt was it's not about what you know, it's about who you know."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2039.5,
+      "text": "Which that's, everybody kind of knows that. But especially in today's world with, with job applications and AI and, and, and all that, it's I feel bad for the Yeah, I feel bad, A, for the companies that are trying to find applicants, because I can only imagine the number of applications they get. And then for people on the other end like me trying to apply for the jobs, I feel like just a, a drop in a bucket, and it's nearly impossible to get any vision, uh, or get, get, you know, get anybody to look at your resume or your application and say, \"Wow, this might be a good candidate.\" So of course you have to know people. So meeting people, having them help you get your application through the system and to the right person, maybe kind of ahead of everybody else, that's what it really comes down to. So creating connections and, and knowing people and having a good network is, is vitally important now, more so probably than ever."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2091.6,
+      "text": "Yeah, putting yourself out there, definitely. And the job market is, is tough for sure. And yeah, maybe that's one of the reason that to have those 200 jobs and a lot of people looking for work at the same time, because I think everything is a bit fucked up at the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2107.1,
+      "text": "yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2107.7,
+      "text": "as you say, company get a t- uh, hundreds of, uh, AI applications, so it's really hard to filter. They probably use some tools to filter and maybe they filter out the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2117.0,
+      "text": "Right? Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2118.9,
+      "text": "right? And then from the applicant side, it's just really hard even to land a bloody job interview. And then, yeah, I don't know. It's, it's, it's, it's rough. And like with everything, I think you need a bit of luck,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2131.1,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2132.1,
+      "text": "like with everything in life."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2133.7,
+      "text": "it's, it's true"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2134.8,
+      "text": "had actually, I also had the same experience. I know some people who I... But, you know, I went to a lot of conference and there are always some people who I know who look, are looking for work, and I'm telling them, \"Why don't you go and talk to this person or that person? Tell them you are looking for work.\" 'Cause you are right. For whatever reason, people don't like to talk"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2151.2,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2152.1,
+      "text": "which is I think if you're looking for work, you should just tell it to everybody. You never know who you talk to are looking for exactly you or who will talk to someone who's looking for you and they will spread the information or just pass it along because wouldn't know. If I know somebody's looking for, for like, uh, your caliber of developer, of course I'm gonna reach you, reach out to you first, right? Because I know you are looking for work. But if I don't know,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2173.5,
+      "text": "Yeah,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2173.9,
+      "text": "how"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2174.2,
+      "text": "you can't help. And that's, that's something that, uh, uh, I've tried. I've, I've, I've had to force myself to get better at doing, uh, this conference especially, of just going up to people, be they folks at the Figma booth or at the Laravel booth or whatever, and say, \"Hey, uh, are you guys hiring? You know, I'm looking for work just by chance.\" And, and, and if, if they don't know, maybe they'll know somebody who knows, and then you've made that connection. And then, like you said, they know, and they know you, and, um, and, and nobody knows if they don't know. So share that"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2205.9,
+      "text": "But I think something actually changed the last year probably. Yeah, about the last year or so. Because I remember when I went to conferences, a lot of times peop- when peoples came up to me and told me they are looking for people, I always had to say, \"Yeah, I'm not looking, I'm not looking, but I know somebody who's looking.\" Or I just try to, to connect people, I was never looking for work when I went to conferences. But this last Railsbridge, I don't remember anybody coming up to me and telling me that, \"Hey, we are looking for people. Do you know anybody who's looking for work?\""
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2238.4,
+      "text": "Interesting"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2239.3,
+      "text": "don't know, I don't know if that's just, uh, a coincidence or, or just whatever, or, or it's just a sign of that something is a bit going to the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2250.3,
+      "text": "Yeah. I, I think I agree with you completely that the system is, is, is broken to some degree right now with all the flood of applicants that these-- all the companies are getting out there. And so it's broken from, from all of the respects because it's just like they're getting a fire hose of applications. How are you gonna find truly good candidates in, in a situation like that? You-- It's, it's... I have to imagine it's so hard. I mean, you're literally just, like, throwing your hand in there and pulling somebody out and saying, \"You want a job?\" Um, because you, you can't. So therefore, you have to continue to rely on, I'm answering my own question here, your connections. So company, company, company ABC opens up a job application."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2297.9,
+      "text": "They get 1,000 applicants. They're never gonna be able to, like, reliably pick through that. Maybe they've got an AI agent who's helping with it or something like that. But they know you, who works at ABC Company, and can, can recommend people, and so it's that word-of-mouth network that really, again, who you know, uh, gets back to it. And then you know that I'm looking for work, and you connect me with the folks at ABC Company, and then boom, I get in, and there you go. Um, it's, it's almost like the, the, the job application process that, that exists out there, upload your resume, fill out this form, is just for show. It's just because they have to. It's just-- It's there so people know that this job exists. But to, to, to"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2343.0,
+      "text": "Yeah, because e- especially if it's a public company, they need to show to the shareholders, right?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2347.1,
+      "text": "yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2347.8,
+      "text": "actually growing. We are looking for people.\" And maybe they don't even look. I think there are also ghost"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2352.0,
+      "text": "Yes. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2353.4,
+      "text": "these companies, they just advertise, but they don't want to actually"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2356.7,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2357.5,
+      "text": "And that might be actually the reason why people are not coming up to me and telling me they are looking for people, because I think there's a huge uncertainty everybody what's going in a"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2366.7,
+      "text": "Well, that too. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2368.5,
+      "text": "right? So I, I, maybe they are a bit hesitant to hire. I, I don't know. But if business is going well, then, and they need manpower, I think companies should still"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2378.5,
+      "text": "Yeah, it's a good point."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2379.4,
+      "text": "can just fire"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2380.6,
+      "text": "Right?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2381.1,
+      "text": "need to, right?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2381.9,
+      "text": "The other side of it too"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2383.3,
+      "text": "know, so"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2384.0,
+      "text": "is that, you know, what's gonna happen? What's the job market look like? What does tech look like? What does software engineering look like in today, in tomorrow, and in six months? Uh, that's, that's part of this whole equation, but, uh, not an insignificant part of it. So, uh, a lot of uncertainty there"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2401.9,
+      "text": "Yeah. Yeah, and actually that just reminds me. So I, I did some stuff last week, uh, some, uh, AI red teaming, uh, exercises, and I think I want to learn more about the security aspects of AI because ma- so if development is going away, let's say in a year or in six months, that stuff will be still around because it's not the, not just the typical prompt injection and hacking and AI integration or whatever, but like poisoning AI models and like all this evasion model filtering and all this stuff is pretty interesting subject. But let me ask you a question. So traditionally people think that to be a programmer you need to know mathematics, right?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2447.5,
+      "text": "And I always tell everybody, \"That's bullshit.\" I don't use maths at all during my day-to-day work. Like super rarely, I don't use"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2455.5,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2456.4,
+      "text": "But this shit, actually, this shit is requires, uh, higher level of mathematics than my level of mathematics. So I need to sharpen my math skills. But is it your experience as well, or do you use math during your"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2469.2,
+      "text": "No, I don't tell my kids, but don't tell my kids, but I don't use math. You know? Like, not to any significant degree, no. I, I, I wouldn't say I do."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2480.7,
+      "text": "Logic. Use a lot of logic,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2482.7,
+      "text": "definitely plenty of logic"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2484.1,
+      "text": "than that, like calculus, we"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2485.9,
+      "text": "No, I'm not doing derivatives or, or integrals or anything like that. Um, at least it, it... Maybe under the hood things are doing it for me, but I'm not for sure"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2496.2,
+      "text": "Yeah, but for this AI stuff, for this advanced AI hacking, you need to know some, some advanced mathematics, which I need to wrap my head around."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2502.9,
+      "text": "What would be, what would be one example of when you would need advanced mathematics? I mean, I, I don't not believe you, but I'm just curious. When would you, when would you need something like that? Do you have s- an idea or something you can think of?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2513.2,
+      "text": "evasion, uh, and you do this evasion, uh, uh, uh, evasions, and then you need to... Well, this is the thing. I don't even know"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2524.2,
+      "text": "Yeah, yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2525.3,
+      "text": "to explain it really well. But there are some mathematical formulas which you use and run the data through, but you don't do it actually yourself because there's tooling, but it's, you still need to understand a little bit of the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2535.8,
+      "text": "Right. Understand what's going on"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2538.1,
+      "text": "you get the same, uh, yeah, and you get the same data, which is similar data, which is close to the original data, but it's not, and it's just far enough to pass through the, the filters. So you, you evade the filter, there is some calculations which you need to do to figure out how to, to bypass this. Because a lot of this AI analysis basically it maths, right?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2562.2,
+      "text": "Sure"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2562.7,
+      "text": "to, to, uh, what's the word? Decipher how they do it on their end, and then what data is going to pass these filters"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2572.2,
+      "text": "that's a good point. We're definitely using math every day. These models that we're using to, to, to work with are using tons of math. Um, you know, probabilities and, and, and, and all sorts of things. But, you know, we're not sitting here clanking away and X over four divided by Y. You know, none of that's happening on my desk here."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2594.1,
+      "text": "All obstructed away,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2595.2,
+      "text": "Yeah. Totally. It's abstracted. It- that's the best way to put it. Precisely. Yeah. Yeah, I think security,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2602.1,
+      "text": "Yeah, but I"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2602.7,
+      "text": "that's gonna You know, the, the 'Cause you're a guy- a security, that's where you work mainly, and security is gonna be something that's, that's gonna stick, man. I don't You know, I say that... L- actually, let me take that back. Let me take that back. Security seems like something, we just said that programming might go away. I'm not sure how true that is. It will change, I think. But security, security has to stay, right? Or does it? You know? What do you think?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2629.3,
+      "text": "change. I think it will change a lot. It's just like programming, it will change a lot. It's like the... But I think maybe in security it's a bit different than in programming in, in, uh, in a sense. So for instance, even today you are still, you don't really look as much for, but you still look for these silly old vulnerabilities like SQL"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2651.8,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2652.2,
+      "text": "Like, it's very rare these days because everybody uses an ORM, but let's say 15 years ago it was a very common vulnerability, right? But then because of all the issues, the developers caught up and they built tools, which makes it pretty much really hard to, to write a, a SQL injection vulnerability into your code base. So now you don't really hunt for those, but there are other things. So now you can actually focus on the more advanced stuff and hunt for different vulnerabilities. And I think this is where security industry is going now. we are not going to hunt for the issues we are hunting for today because that will be all, like, handed out to agents or, or it'll be just abstracted away in some way. But there will be something else. For instance, what I was just mentioning, that maybe we'll try to poison all these models and see if, see how to make sure that's not gonna happen, and come up with defensive technologies for that."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2704.2,
+      "text": "And then once that is fixed, there will be something"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2706.4,
+      "text": "Right."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2706.8,
+      "text": "always something"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2707.7,
+      "text": "that's a good point. That's a really good point"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2709.7,
+      "text": "with programming, because are not going to write a program probably, but you still need to, to talk to, to the LLMs. I don't think there will be like, uh, that's basically AGI,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2720.3,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2720.7,
+      "text": "everything is completely autonomous and somebody just started something, a spark somewhere, and everything goes without any human intervention or interaction. I don't think that's, I don't think that's gonna happen, but who"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2733.7,
+      "text": "But did you think that today, at the end of 2026, an agent, a computer would be writing most of your code? Did you think that two years ago, three years ago?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2746.2,
+      "text": "No, I didn't think that even a"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2747.4,
+      "text": "Yeah. Yeah. It's nuts"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2750.0,
+      "text": "like, I remember last re- last year at Rails Worth, there were a few people who said, \"Oh yeah, I didn't write a line of code for a month or two,\" or whatever, I was, like, super surprised. I'm like, \"Man, I- maybe I'm using these models wrong or whatever, but I, I, I need to rewrite the stuff they generate so many times that I think I'm faster them.\" But then at this Rails Worth, and I, and I wasn't the only one, there were a lot of people who say the same, but at this Rails Worth, it completely"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2781.0,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2781.9,
+      "text": "It was I don't even know if I talked to anyone who say they, they just hand"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2787.2,
+      "text": "Well, when"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2787.8,
+      "text": "I still write some code hand though,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2790.1,
+      "text": "D- DHH at one point, I th- in his, I think it was in his... Forget if it was the keynote with his opening keynote or the one where he and Matz had a little chat. Um, but, uh, he, he, he said, \"Hey, raise your hands out there in the audience. Who's writing code by hand?\" And like five or six people raised their hand out of the nine or 100 or 1,000 people over there. So, you know, y- nobody's writing code by hand"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2812.7,
+      "text": "what, what, what does writing code by hand mean?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2816.1,
+      "text": "There"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2816.5,
+      "text": "Because I still write code by"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2819.2,
+      "text": "How do you define that?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2820.1,
+      "text": "still rewrite code. still... So sometimes I, uh, tell the LLM, \"Okay, I'm, I'm working on this stuff, and then I need this implementation,\" whatever. It writes something. But if there is something which I want to change, many times it doesn't make sense to go back to the LLM from the-- I review the code in Vim anyways. And then it doesn't make sense to go back to the LLM and tell, \"Hey, can you change this and that?\" It's much faster to just"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2844.5,
+      "text": "Do it. Y- yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2846.9,
+      "text": "So I just, I just change it, rewrite it, so I write code by hand. And for instance, you just say that you, you just ask an agent to update all your applications. I did that by hand actually,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2858.0,
+      "text": "Yeah, it's like telling your agent to, to move that button to the right by 40 pixels. No, move it right four more pixels. No, two more pixels. Just go it right in the code"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2868.2,
+      "text": "Exactly. Exactly. Or, or if you just don't like the naming it came up for something, and you just change it or, or whatever, or you are just like, \"Yeah, it uses an early return,\" and you're like, \"Fuck, I don't like"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2879.7,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2879.8,
+      "text": "returns,\" it's just much faster to change it. Of course, you should put all those this into your Claude"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2885.3,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2886.2,
+      "text": "or whatever, but it's not happening. But sometimes you have those instructions, and this motherfucker still do it,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2891.5,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2892.5,
+      "text": "Like, you know how many times it does things which I explicitly tell it to not do?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2896.5,
+      "text": "Yes. Yes, in fact, I do know."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2898.7,
+      "text": "\"Don't commit this. Don't commit this.\" \"I committed it for you.\""
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2902.8,
+      "text": "Oh, that's, those are the ones that, that, that just get me when I have it in my, my global, my universal, my galactical MD file, agents file, don't commit or push until I tell you to. And it says that it pushed to main and I didn't ask it to."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2921.4,
+      "text": "You shouldn't be able to push to main, by the way."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2925.5,
+      "text": "we'll, we'll, we'll save that conversation for later. Mm. I'm living on the edge over here, Greg"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2932.5,
+      "text": "think, I, I think at the end of-- by the end of the year, b- I, I write less and less code for sure by hand, but I still write some code by hand. And, uh, I still review code. I don't know if I will reach a point where I don't review it. I know I'm not gonna m- I'm probably not gonna make it long term if I still review code in a year but I don't know. It's-- A- as I said, it's, it's like gambling."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2958.3,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2959.1,
+      "text": "some days I'm like, \"Shit, this is amazing.\" Some days I'm like, \"How can you trust this?\""
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2965.6,
+      "text": "I think we talk about this just about every week when we chat."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2969.2,
+      "text": "Yeah. Yeah. But how, how is your experience? So you are always happy with the LLM"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 2975.6,
+      "text": "No, of course not. And what gets me are, are the moments when it-- when I have given it either in that prompt an explicit instruction or more often than not in, in my Claude MD file, and I said, \"Here's, here's the way I work. Make sure you follow these,\" and it just doesn't do it. And I feel like it's been happening more in the last month or so where, where it does things that are explicitly and have been for a long time in my Claude file and, and it's doing them, and I'm saying, \"Wait, why did you do that? That's in your directions not to do it.\" And it says, \"Oh, you're right. I overlooked that or I didn't...\" It feels like it's not-- these models aren't, at least Claude, which is what I almost entirely use, is, is not, not running through all of its, doing all of its checks before it does thing."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3021.1,
+      "text": "Running through the Claude file, running through the prompt clearly and, and all those things. It's just kind of, \"Eh, I'll just do what it, kind of what it said.\" You know, it's, it's in a way that's more human, right? Somebody says, \"Go do this task for me,\" and, and you haven't given it an explicit direction list of what to do, you just said, \"Get this done.\" I feel like that's kinda what's been happening more often, is it's getting things done, but it didn't take that list of instructions you gave it. And which is the nice thing about agents, that you can be-- I would, I would never be able to do this with a real engineer saying, \"Here's this list, this Claude.md file that has very explicit, obtuse, uh, ways I like to work. Follow this all the time.\" You know? You couldn't do that, but with an agent you can."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3066.1,
+      "text": "But it's, it's not been doing it. So it-- There's-- These a- these agents are amazing. I think also on the other side of that, I, I think I'll s- I'll say we as developers are getting a little bit, uh, spoiled isn't the right word, but just, uh, accustomed to, because it, it seems like it's, it's, it's kind of these agents are, are, are maybe not writing as well as we want them to, and they continue to do that. But think where we were two months ago. This is way better than that. And it's one of those situations where we're,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3098.6,
+      "text": "Oh"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3098.8,
+      "text": "we're always gonna have pains. It's always gonna be not quite what you want it to be. It's always gonna be a little bit off, because that's just what happens on the edge, you know, i-in, in the front, if you will. Um, so I think there's some of that going on as well, potentially."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3119.2,
+      "text": "Yeah. But you know how you can enforce your human colleague to do something a certain way? You can use linters and, uh, you can use static code analysis"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3129.4,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3130.0,
+      "text": "and just enforce rule like no early returns, otherwise RuboCop is going to"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3133.6,
+      "text": "Yeah,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3134.0,
+      "text": "right?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3134.6,
+      "text": "true. That's the old school, that's the old school Claude file. You know, the agents file was, were things like that. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3141.6,
+      "text": "Yeah, maybe actually, maybe that would be a way to build on top of the LLM. So"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3145.3,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3145.7,
+      "text": "after your changes, maybe keep ready for me to review, run RuboCop and all these linters, and, uh, based on"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3153.9,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3155.9,
+      "text": "And then let me know when everything is actually according to those bloody rules"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3159.3,
+      "text": "Are there... That, that's a really good point 'cause we've got these, these linters and, and, and, and things like that that run and check your things. Somebody's already has to-- Maybe it exists, but is, are there, are there tools that exist that do the same thing that would check to make sure, like these should be built into, to the agents almost, but if not, it should be on your machine or where you're coding that say, \"All right, you've given this instruction, you've done this feature. Let's make sure it actually does,\" a-and it's a deterministic check. Let's make sure it follows the agent's file. Let's make sure it does all these things that are kind of like the ground rules, right? That, that you didn't tell it to do on that prompt, but it's the way it should be. Never use em dashes, never style this way, never do that."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3204.4,
+      "text": "Did we do that? You think the agent should do that. You, you have that expectation, but maybe there's a, an explicit step that we, that, that could be done. Do those... Do tools like that exist yet that you know of?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3217.3,
+      "text": "Yes, I, I think so. I haven't checked, but I think Carmine Paolino, who"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3221.6,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3222.0,
+      "text": "LLM, I think he has some. He's like a, a, a spec thing, and I think it actually does something"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3230.4,
+      "text": "Okay"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3230.9,
+      "text": "it does some, uh... It, uh, checks the output, the LLM output for specific rules, and if it doesn't match, I don't know how"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3238.1,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3238.5,
+      "text": "I think there is a tool like that. So we can put in the show notes the, the name of the tool. I will"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3243.0,
+      "text": "Right on."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3243.4,
+      "text": "after the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3244.6,
+      "text": "On that note, I got to br- very, very"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3246.4,
+      "text": "ha- I have not tried it. I haven't tried it, but actually, yeah, this is the thing. You, you know, I c- I complain a lot, lot about this shit, but maybe I should actually act"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3254.4,
+      "text": "Right, right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3255.4,
+      "text": "some systems which prevent all of this shit happening all the time. But"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3260.8,
+      "text": "We, we need to have, we need to have Carmina on the show. Uh, I, I briefly met him at, at SF Ruby, and we chatted super briefly, and I said, \"Hey, Greg and I need to have you on the show so we can have Mon and he can tell us all about it.\" Um, so I gave him the brief heads-up that we were gonna be giving him a call at some point to, to come on the show"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3278.3,
+      "text": "Yeah, we should have him for sure. Uh, yeah, maybe we can check with this tool and discuss how that stuff came about. And, and yeah, I, I should experiment with that. But my thing is, so I'm not the kind of guy... You know, there are people who tweak their Vim configs or used to tweak their Vim configs like hours and everything. I'm always like, \"I wanna get shit"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3299.0,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3299.3,
+      "text": "So I- it's, it's much quicker to just get it done now, then not build a system to prevent the same shit happening from again in the future than just getting it"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3309.0,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3309.8,
+      "text": "myself, just get on with it and not worry about it. But long term, of course, I'm wasting"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3315.2,
+      "text": "Yeah. That's a tough-- I, I struggle with that all the time too, and building systems that can make work more efficient, but then making sure you don't spend too much time building the system and not actually getting the work done. Uh, that's, that's a balance I, I struggle with because I love systems and I love, uh, efficiencies and making things easy, repeatable. But I'll admit I often get stuck in working on the tools and not the work."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3345.0,
+      "text": "Yeah, I'm, I'm on the other side of the spectrum. I don't really fall for that trap. I'm even"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3349.9,
+      "text": "Good for you"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3350.6,
+      "text": "always a bit hesitant. like, \"I'm not gonna jump on something.\" There are s- there are certain things where I'm early, but only a few. I'm like, \"Yeah, I, I don't fall for the new shiny things. I will wait.\" And sometimes they just fade away by"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3365.0,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3365.6,
+      "text": "try it,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3366.9,
+      "text": "But building, but building systems around work that you're doing so it can be-- so you don't have to do the same work twice. It's kinda like keeping your workflow dry. Uh, you know, you, you wanna not have these repetitive things in your workflow. That's the kinda stuff I'm thinking of, uh, whatever it might be, uh, just so you can, can, can be more efficient. Um, and"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3389.2,
+      "text": "Yeah, but maybe our upload release will just make this whole issue obsolete, and maybe"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3394.8,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3395.5,
+      "text": "two releases from now,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3396.9,
+      "text": "Hmm"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3397.3,
+      "text": "the, the, the model down, the model two generations down the line will not have the same issue. And then I'm like, \"Oh, yeah, I saved time,\" because I was postponing it enough that I don't even need to"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3407.8,
+      "text": "Yeah. Yeah. Yeah, it's, it's very true. That makes me think about one of, uh, at the, at the conference in SF Ruby last week, uh, I was... One of the little sessions that they had was where, um, they had a couple of VC, uh, investors i-in this, in this little room with us, and we broke up into groups and had to create a product and pitch it to them. And, and they would kinda give us feedback and poke holes in it in, as if we were pitching an actual product. And, uh, our group came up with this idea of, uh, you know how, uh, agents are really slow working the browser today. Uh, if you wanna have Claude do something in the browser, it essentially, to my knowledge, takes a screenshot, analyzes it, makes an action, analyzes the screenshot. So it's a lot of screenshots and analy-ana-analysis, screenshot analysis over and over."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3456.7,
+      "text": "So it's super slow, and we said, \"We need to come up with a tool that can make that more efficient.\" We, we made this tool and had an idea for it, but then, um, Chad Metcalfe, who was one of the guys, one of the investors who was in our, in our session, said, e-essentially, I'm paraphrasing here, \"Well, don't you think in a couple, couple of generations these models will just be better and do it for us?\" And we said, \"Yeah, that's probably right.\" So"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3479.0,
+      "text": "By the time you get it, get it out to the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3480.6,
+      "text": "Right. The, the models are gonna, they're, they're gonna do it for you anyway, so, uh, that's a real, that's a really, uh, interesting nugget there to think about"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3491.0,
+      "text": "Yeah. Yeah. But, uh, yeah, I don't know. I sh- probably I should improve some of my systems, but"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3499.0,
+      "text": "Just don't spend time on the systems. You, you gotta find the balance, uh, that tipping point of, of when working on the systems is taking more time than you would save by using said systems"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3511.2,
+      "text": "Yeah. But it's really hard to guesstimate that,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3514.3,
+      "text": "Always, especially in the age of, of agents and, and models like you said, that are coming out new every few weeks. Uh, um, man, Neon is the hot word of the day. Um, was it, uh, G-"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3524.8,
+      "text": "name of the mother-- Oh, is that the, the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3527.1,
+      "text": "Yeah, that came out recently, like yesterday or the day before. I, I mean, my whole feed was Neon, Neon, Neon, Neon. Um, so I haven't gotten to play with it yet, but, uh, it's the model of the day."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3538.7,
+      "text": "but"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3539.0,
+      "text": "I-- and I usually don't."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3540.0,
+      "text": "I don't jump..."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3541.3,
+      "text": "Yeah, I don't usually, I don't usually... I, I stick with,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3544.1,
+      "text": "on"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3544.3,
+      "text": "stick with Claude and, and, and I just go with it because I don't have the time and desire to, to be model hopping all that much 'cause it's just, it's too much"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3553.4,
+      "text": "Yeah. And for the way I use these models, I think it doesn't matter too much"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3558.9,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3559.7,
+      "text": "to"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3560.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3561.7,
+      "text": "It's-- I don't know. Maybe it matters a little, but it's not- doesn't matter too much, to be honest,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3567.6,
+      "text": "I can, I can..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3568.4,
+      "text": "still handhold a lot."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3569.5,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3570.2,
+      "text": "I shouldn't, but I still do. But yeah, I don't know."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3575.8,
+      "text": "What, uh, what else has happened in the last week in, in the, the world of tech that we wanna chat on before we get to the end of our show today?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3585.8,
+      "text": "We discussed the Ruby release. There was nothing in Rails as far as I remember, or nothing mentionable"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3593.7,
+      "text": "What up?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3594.6,
+      "text": "she was already released 4.5"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3597.5,
+      "text": "came out a couple of weeks ago, I think. Yeah I've started using Glyph. Have you played with Glyph?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3607.3,
+      "text": "No. What is"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3608.3,
+      "text": "it's, um, it's like a remote desktop tool essentially built into Omachi now that, um... Like, I have a, a little, uh, Beelink home server box in my office here. Uh, it's headless. It's just... It runs a lot of my stuff. Um, and I can now-- I used to always just SSH into it, but there are certain things where I wanna see, see the workspace, right, remotely, and, uh, it's a, it's a way s- you can, you can... I think it's through Tailscale, through SSH essentially. Um, you, you can connect to it, and you can run it, run it like a, like... And you can see, see an actual desktop and, and work with it and manipulate it just like it's a remote, you know, a remote, uh, uh, computer with a desktop, uh, actual, a GUI and, and, and, and all that stuff which is, which is amazing for those moments when my, my bot or whatever living on there says, \"Oh, go look at this window."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3660.4,
+      "text": "Go look at that window.\" And I'm thinking, \"I'm not anywhere near this computer. I don't have a monitor on it.\" Well, now I can just pop in real quick and, and do it, so it's been really handy for those few cases."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3670.0,
+      "text": "Yeah, but there is RDP, there is, uh, open RDP or whatever,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3675.3,
+      "text": "Sure. There's other tools that have existed, but this is just right there built in and it's, it's click, click done, and, uh, it, uh, it's really slick, so"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3684.3,
+      "text": "I will, I will have a look and see how it"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3686.6,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3687.4,
+      "text": "'Cause yeah, that's, uh, that, uh, then I, maybe I wouldn't my 16-inch framework with me everywhere. I would just take a small one and just connect back"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3695.0,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3695.6,
+      "text": "I"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3696.3,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3697.1,
+      "text": "take a laptop out."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3697.9,
+      "text": "I've actually started using my, my little Beelink, uh, as my, my dev machine. So I've got my, um... I've been using Herder, uh, uh, to, to run all my agents and all my sessions, and I just run Herder on my, on my Framework 13 laptop. And but if I ever need to go away, close my lid on my laptop and it's still whizzing in the, on the Beelink back in the office there. Uh, it does, it does present some glitches here and there, uh, in terms of it, it might pop open a browser window and I'm like, \"Where is it?\" Well, it's on that Beelink back in my office, not on my Framework that's on my lap here. So those little idiosyncrasies are, are, are tricky sometimes for me to remember that I'm not actually writing the code on my laptop. Um, but it's, uh, it's handy, so"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3744.6,
+      "text": "Yeah, I'm a bit with, uh, Herder. Because I use Zelish, which is a terminal multiplexer, and I love key bindings of Zelish. Like, I think I use the defaults probably. Maybe I did some changes. I think I, I might use the defaults, and defaults just works amazingly well for me. But in Herder, I just, I need to figure out a good"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3766.1,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3766.7,
+      "text": "doesn't conflict my Zelish"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3768.9,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3769.7,
+      "text": "just to move between tabs. Because, you know, if you make, I don't know how they call it, a session or something, or I don't know. But you can create like a, a, a"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3779.6,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3779.9,
+      "text": "something, and then you could create the multiple tabs. But for one project, you need five tabs, right?"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3784.3,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3785.0,
+      "text": "for me, because I need one for the LLM, one for, uh, the console,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3791.2,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3791.7,
+      "text": "so I can just run any shell command like deployment, whatever. Then another one for reviewing with, uh,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3797.4,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3797.7,
+      "text": "and to change it. Maybe another one to run the actual application"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3802.4,
+      "text": "Yep."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3803.1,
+      "text": "process."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3804.3,
+      "text": "Yeah, if you--"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3804.8,
+      "text": "at least I"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3805.4,
+      "text": "they're all similar tools, and if it works for you, there's no reason to, again, no reason to shift your tools and waste time working on that. But, uh, uh, yeah, her"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3814.1,
+      "text": "I like, uh, a few things about Helib, but I don't like the key"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3817.4,
+      "text": "Yeah. The key bindings, it, it's... I'm, I'm still trying to get used to those and, and candidly not using them as much as I would like to. I'm using the mouse more than I would like to. Uh, but, uh, it's just about getting that muscle memory and, and, like exactly what we just talked about. I could get better and get through that struggle period of, of getting the muscle memory down, and then it would be just flying across the keyboard, or I can just use the mouse, use the mouse, use the mouse, get it done, which over time is a waste of time"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3845.3,
+      "text": "Yeah, I think for me, the default key bindings conflict with"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3849.1,
+      "text": "some other gotcha"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3850.7,
+      "text": "puts Zellish into lock mode or whatever it's called when listen to the, to the key bindings, and then I could use"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3858.6,
+      "text": "You could probably, you could probably import your ZElitch key bindings into, into, to Herder, some custom key bindings, I'm sure"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3868.4,
+      "text": "Maybe, yeah. Maybe I should"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3869.8,
+      "text": "Have your, have your agent look into it, Greg. You don't need to look into anything."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3875.2,
+      "text": "I still need to look into the result from the agent and experiment with it and make sure it"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3879.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3880.3,
+      "text": "because I don't know. So actually I use my... You know, I told you, um, couple of ep-episodes back that I m-made my own interception proxy because now it's, it's very cheap to, to create a tool for yourself, right? And now I actually gave it some real world usage, and know how many bloody bugs I had to fix? It's unfuckingbelievable. And everything looked amazing, right? But then things just, I'm like, \"This shit is very weird. Why, why am I getting this result?\" And then it was because of bugs because I mean, is why I say I don't have high trust in these LLM"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3918.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3918.5,
+      "text": "You need to have like ve- high level of due diligence to make sure that the, the actual output does what it should. It's not just it looks"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3926.8,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3927.3,
+      "text": "actually works okay."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3929.8,
+      "text": "Trust but verify"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3930.9,
+      "text": "it's getting there. Yeah, you still need the verification step. And some of them are because, you know, it's like it looks really good. It's, it's very confident, right? And then, uh, doesn't work, then you are like questioning yourself even like, \"Am, am... Is it just me? Am I stupid or"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3948.0,
+      "text": "Right?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3950.4,
+      "text": "Uh, but yeah, but that tool is getting, uh, there nicely now. I, yeah, now I added a lot more shit and now the UI is a bit crowded, so I need to figure out how to make it, uh, better and nicer. But it's just nice. I replaced a 600 bucks a"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3968.0,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3969.2,
+      "text": "per"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3969.7,
+      "text": "Those are the best. Those are the best. I've done a few of those too"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3975.7,
+      "text": "It's nowhere near as feature complete as Burp yet, but I never u- I, I use maybe 20% of Burp"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3984.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3985.1,
+      "text": "so I only n- need what I, what I regularly use. And slowly but surely, whenever I need something, I'm like, \"Okay,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3991.5,
+      "text": "Just add it. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3992.9,
+      "text": "oh, it's missing. Let's just spend 30, 40 minutes to add the"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 3996.5,
+      "text": "Ah, that's what I love"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3997.7,
+      "text": "I know I need to test and verify it properly."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4000.0,
+      "text": "Yeah. That's"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4001.8,
+      "text": "I, I actually, \"Yeah, that shit is done. It's working. It looks okay,\" but I never really stress test it, and when I use it in a real world scenario, that's when things"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4010.9,
+      "text": "Right. I, I absolutely love that part about building your own software, uh, is that when a feature, when you, when you run into some friction, uh, y- of, of something you want the application to do, just make it happen. Add that feature, make the tweak,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4025.8,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4026.2,
+      "text": "and then, and then you've got it"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4030.1,
+      "text": "Yeah, but you know what's funny? So adding a tweak, it's wi- much faster with LLMs than without LLMs, right? But it still feels slow sometimes, like, \"Oh, fuck, now I need to break, like, work and add this feature to the tool to do"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4042.7,
+      "text": "Right, right, right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4044.8,
+      "text": "and then because this is a compiled application, so I need to"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4048.0,
+      "text": "Ага"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4048.6,
+      "text": "\"Okay, let's do this.\" And I need to review the code in a language which I'm not really using every day, so I'm not super familiar with it. I need to, to at least do, do some verification, and then I need to stop the application, recompile it,"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4062.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4062.9,
+      "text": "again, and then carry on. So it's much, much faster than without an LLM, right? Because now I wouldn't even need to research and think a lot about how"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4070.8,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4072.8,
+      "text": "but it still feels slow, and that's also something odd. These LLMs make things, makes-- they make a process much faster than it was before, but still I need to wait. It"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4084.2,
+      "text": "Come on, man"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4085.5,
+      "text": "right? I'm like, \"Why the fuck are you so slow?\" And it gets stuff done which would take an hour in five minutes, but that five minutes feel like pulling"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4093.8,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4094.6,
+      "text": "sometimes."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4095.8,
+      "text": "we're just the living on the edge here of, of pr- of, of, of improvement where, where everything's always slow and we want it to be faster and better, but if we look back to yesterday, it's 10 times better than it was yesterday, so"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4108.4,
+      "text": "Oh yeah, but your expectations are"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4110.1,
+      "text": "always up in the sky. Yeah. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4113.7,
+      "text": "Yeah. 'Cause I remember I had the same thing with, you know, optimizing test suits"
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4117.7,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4118.2,
+      "text": "thing in, in Rails. Like, \"Oh yeah, but let's make this faster because then it's a faster feedback loop,\" right? But you never got to fast enough because it's, it, it always took some time."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4129.2,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4130.7,
+      "text": "But, uh, yeah. Oh, let me mute my phone. but yeah, it's a very interesting time, and it's funny how the expectations are always moving it's... I know, I know because it gets stuff done, which would take much longer than it takes, but it's still like, \"Come on, why are you so slow?\""
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4153.8,
+      "text": "All right. Well, here we are getting to the end. We've chatted for over an hour today. Probably a, a good enough spot as any to, to, to bring the episode to a close. Uh, you can find the, the episode notes, full notes at pingbackpodcast.com. Um, we'll have things, uh, episode will... All the information will be up there. Find us on X, uh, @pingbackpodcast. And until next time, Greg, have a great week"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4181.4,
+      "text": "You too, and hope see you next week."
+    },
+    {
+      "speaker": "Joel Gaff Jr.",
+      "t": 4183.3,
+      "text": "All right, take care"
+    }
+  ]
+}
