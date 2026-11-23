@@ -16,9 +16,10 @@ class PagesRestyleTest < SiteTest
     end
   end
 
-  # The latest episode gets its own feature card, so the grid holds the rest.
+  # The latest episode gets its own feature card; the grid holds the next six
+  # (home.html slices 1, 6), and "All episodes" covers the rest.
   def test_homepage_lists_earlier_episodes_as_cards
-    assert_episode_cards(page("/"), released.drop(1).map { |ep| ep["episode"] })
+    assert_episode_cards(page("/"), released.drop(1).first(6).map { |ep| ep["episode"] })
   end
 
   def test_episodes_page_lists_episodes_as_cards
