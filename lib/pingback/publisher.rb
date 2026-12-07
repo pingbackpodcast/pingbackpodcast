@@ -3,34 +3,36 @@
 require "yaml"
 require "time"
 require "kramdown"
-require "uri"
-require "tmpdir"
 require_relative "episode_file"
 require_relative "buzzsprout"
 require_relative "transcript"
 require_relative "youtube_text"
+require_relative "youtube"
 
 module Pingback
   # bin/episode sync / publish / status: the repo's episode file is the source
-  # of truth; Buzzsprout and the YouTube description are filled from it.
+  # of truth; Buzzsprout and YouTube (title, description, thumbnail,
+  # schedule) are filled from it.
   class Publisher
     class Error < StandardError; end
 
     SYNC_FIELDS = %w[title description tags episode_number].freeze
 
-    # buzzsprout: a client, or a proc that builds one (called only when an
-    # API call is actually about to happen).
-    def initialize(root:, buzzsprout:, clipboard: nil, out: $stdout)
-      @root, @buzzsprout, @clipboard, @out = root, buzzsprout, clipboard, out
+    # buzzsprout / youtube: a client, or a proc that builds one (called only
+    # when an API call is actually about to happen). Without youtube, the
+    # description goes to the clipboard for pasting in Studio.
+    def initialize(root:, buzzsprout:, youtube: nil, clipboard: nil, out: $stdout)
+      @root, @buzzsprout, @youtube, @clipboard, @out = root, buzzsprout, youtube, clipboard, out
       @config = YAML.safe_load_file(File.join(root, "_config.yml")) || {}
     end
 
-    # Push title, show notes, tags, number and chapters to Buzzsprout (never
-    # changes private/published), then put the YouTube description on the
-    # clipboard. dry_run: only read and report what would change.
+    # Push title, show notes, tags, number and chapters to Buzzsprout, and
+    # title, description and thumbnail to YouTube (never changes
+    # private/published). dry_run: only read and report what would change.
     def sync(number, dry_run: false)
       ensure_unlocked!(number) unless dry_run
       ep = load(number)
+      youtube_call { Youtube.check_details!(ep["title"], youtube_description(ep)) } if ep["youtube_id"] && @youtube
       id = ep["buzzsprout_id"]
       remote = bz.episode(id)
       wanted = {
@@ -45,6 +47,7 @@ module Pingback
       if dry_run
         remote_chapters = Array(bz.chapters(id))
         report_dry_run(remote, wanted, changes, id, chapters, remote_chapters)
+        youtube_dry_run(ep)
         return
       end
 
@@ -63,40 +66,16 @@ module Pingback
       future = Time.parse(when_at) > Time.now
       say "Buzzsprout: #{future ? "scheduled for #{when_at}" : "published (#{when_at})"}" \
           "#{result['private'] == false ? '' : ' — check the dashboard'}"
-      say "YouTube: set the video to Public in Studio: #{studio_url(ep)}" if ep["youtube_id"]
-    end
+      return unless ep["youtube_id"]
 
-    # Descript renders the audio; a new private Buzzsprout episode gets it.
-    # Records buzzsprout_id and descript_project in the episode file.
-    def publish_audio(number, descript_link:, descript:, downloader:)
-      ensure_unlocked!(number)
-      ep = EpisodeFile.find(@root, number) or raise Error, "no post for episode #{number} in _posts/"
-      raise Error, "episode #{number} is already on Buzzsprout (buzzsprout_id #{ep['buzzsprout_id']})" if ep["buzzsprout_id"]
-
-      created = bz.create_episode(
-        "title" => ep["title"], "description" => description_html(ep), "tags" => topic_names(ep).join(","),
-        "episode_number" => ep["episode"], "private" => true
-      )
-      id = created.fetch("id")
-      ep.set!("buzzsprout_id", id)
-      ep.set!("descript_project", descript_link)
-      say "Buzzsprout: created private episode #{id}"
-
-      descript = descript.call if descript.respond_to?(:call)
-      url = descript.publish_audio(descript_link)
-      ext = File.extname(URI(url).path).downcase
-      ext = ".mp3" if ext.empty?
-      Dir.mktmpdir do |dir|
-        file = File.join(dir, "episode-#{number}#{ext}")
-        downloader.call(url, file)
-        bz.upload(id, file)
+      if yt
+        youtube_call { yt.schedule(ep["youtube_id"], Time.parse(when_at)) }
+        say "YouTube: #{future ? "scheduled for #{when_at}" : 'public'}"
+      else
+        say "YouTube: set the video to Public (or schedule it) in Studio: #{studio_url(ep)}"
       end
-      say "Buzzsprout: audio uploaded; the episode stays private until `bin/episode publish #{number}`."
-      say "Next: once Buzzsprout finishes its transcript, run `bin/episode transcript #{number}`."
-      id
     end
 
-    # Just the YouTube description (works before Buzzsprout has the episode).
     # Find the Buzzsprout episode the host published (privately) from Descript
     # by "Episode N" in its title, and record its id in the post.
     def link_buzzsprout(number)
@@ -104,7 +83,7 @@ module Pingback
       return say("Buzzsprout: already linked (buzzsprout_id #{ep['buzzsprout_id']})") if ep["buzzsprout_id"]
 
       ensure_unlocked!(number)
-      matches = Array(bz.episodes).select { |e| e["title"].to_s.match?(/\bepisode\s*#?\s*#{number}(?!\d)/i) }
+      matches = buzzsprout_matches(number)
       raise Error, "no Buzzsprout episode with \"Episode #{number}\" in its title yet; publish it privately from Descript, then run `bin/episode link #{number}`" if matches.empty?
       raise Error, "#{matches.size} Buzzsprout episodes match \"Episode #{number}\" (#{matches.map { |e| e['id'] }.join(', ')}); add the right buzzsprout_id to the post by hand" if matches.size > 1
 
@@ -113,6 +92,7 @@ module Pingback
       say "Buzzsprout: linked \"#{found['title']}\" (#{found['id']}, #{found['private'] ? 'private' : 'PUBLIC'})"
     end
 
+    # Just the YouTube description (works before Buzzsprout has the episode).
     def youtube_text(number)
       ep = EpisodeFile.find(@root, number) or raise Error, "no post for episode #{number} in _posts/"
       raise Error, "episode #{number} has no youtube_id" unless ep["youtube_id"]
@@ -134,7 +114,36 @@ module Pingback
 
     private
 
+    def buzzsprout_matches(number)
+      @buzzsprout_matches ||= {}
+      @buzzsprout_matches[number] ||= Array(bz.episodes).select { |e| e["title"].to_s.match?(/\bepisode\s*#?\s*#{number}(?!\d)/i) }
+    end
+
     def bz = (@bz ||= @buzzsprout.respond_to?(:call) ? @buzzsprout.call : @buzzsprout)
+    def yt = (@yt ||= @youtube.respond_to?(:call) ? @youtube.call : @youtube)
+
+    def youtube_call
+      yield
+    rescue Youtube::Error => e
+      raise Error, e.message
+    end
+
+    def youtube_description(ep)
+      platforms = YAML.safe_load_file(File.join(@root, "_data/platforms.yml")) || []
+      YoutubeText.build(body: ep.body, chapters: Array(ep["chapters"]), url: episode_url(ep), platforms: platforms)
+    end
+
+    def thumbnail_path(ep) = File.join(@root, "assets/images/episodes/episode-#{ep['episode']}.jpg")
+
+    def youtube_dry_run(ep)
+      return unless ep["youtube_id"] && yt
+
+      snippet = youtube_call { yt.video(ep["youtube_id"]) }.fetch("snippet", {})
+      parts = []
+      parts << "title #{snippet['title'].inspect} -> #{ep['title'].inspect}" if snippet["title"] != ep["title"]
+      parts << "the description" if snippet["description"] != youtube_description(ep)
+      say(parts.any? ? "YouTube: would set #{parts.join(' and ')}, and upload the thumbnail" : "YouTube: title and description already set")
+    end
 
     # Episodes up to buzzsprout_locked_through went out before this pipeline
     # existed; nothing here may change them on Buzzsprout.
@@ -148,7 +157,7 @@ module Pingback
 
     def load(number)
       ep = EpisodeFile.find(@root, number) or raise Error, "no post for episode #{number} in _posts/"
-      raise Error, "episode #{number} has no buzzsprout_id yet (export the audio from Descript to Buzzsprout, then add it)" unless ep["buzzsprout_id"]
+      raise Error, "episode #{number} has no buzzsprout_id yet (export the audio privately to Buzzsprout from Descript, then `bin/episode link #{number}`)" unless ep["buzzsprout_id"]
 
       ep
     end
@@ -190,8 +199,18 @@ module Pingback
     def youtube(ep)
       return unless ep["youtube_id"]
 
-      platforms = YAML.safe_load_file(File.join(@root, "_data/platforms.yml")) || []
-      text = YoutubeText.build(body: ep.body, chapters: Array(ep["chapters"]), url: episode_url(ep), platforms: platforms)
+      text = youtube_description(ep)
+      if yt
+        id = ep["youtube_id"]
+        youtube_call { yt.update_details(id, title: ep["title"], description: text) }
+        thumb = thumbnail_path(ep)
+        youtube_call { yt.set_thumbnail(id, thumb) } if File.exist?(thumb)
+        chapters = Array(ep["chapters"]).size
+        say "YouTube: title, description (#{chapters} chapters)#{File.exist?(thumb) ? ' and thumbnail' : ''} set"
+        say "YouTube: no thumbnail yet; run `bin/episode thumbnail #{ep['episode']}` and sync again" unless File.exist?(thumb)
+        return
+      end
+
       copied = @clipboard&.call(text)
       where = copied == :printed ? "printed above" : "copied to the clipboard"
       say "YouTube: description #{where}. Paste it in Studio and Save: #{studio_url(ep)}"

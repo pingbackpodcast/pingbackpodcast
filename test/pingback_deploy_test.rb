@@ -38,12 +38,19 @@ class PingbackDeployTest < Minitest::Test
   def test_skill_exists_and_old_episode_skill_is_gone
     skill = File.read(File.join(ROOT, ".claude/skills/pingback-deploy/SKILL.md"))
     assert_match(/^name: pingback-deploy$/, skill)
-    # Joel sets the thumbnail and writes chapter timestamps in YouTube himself;
-    # the skill takes both from the video instead of making its own.
+    # The hosts export to YouTube (Unlisted) and Buzzsprout (private) from
+    # Descript; the pipeline works only from those two. Claude drafts the
+    # chapters and thumbnail headline, and one "ship it" schedules everything.
     assert_match(/bin\/episode new N --youtube/, skill)
+    refute_match(/--descript|Descript project link|descriptapi/, skill)
+    assert_match(/bin\/episode transcript N --wait/, skill)
     assert_match(/bin\/episode thumbnail N/, skill)
+    assert_match(/thumbnail_text/, skill)
+    assert_match(/ship it/, skill)
+    assert_match(/bin\/episode ship N/, skill)
+    refute_match(/duplicate the Descript project/i, skill)
     refute_match(/thumbnail-style/, skill)
-    # The host's release checklist is checked by bin/episode check.
+    # The release checklist is checked by bin/episode check.
     assert_match(/bin\/episode check N/, skill)
     assert_match(/Monday 09:00 Azores/, skill)
     refute File.exist?(File.join(ROOT, "docs/thumbnail-style.md"))

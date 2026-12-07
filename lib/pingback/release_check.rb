@@ -7,13 +7,13 @@ require_relative "buzzsprout"
 require_relative "transcript"
 
 module Pingback
-  # bin/episode check N: the host's release checklist, checked against
-  # YouTube (yt-dlp), Buzzsprout and the repo. Read-only. Each item is ✓ done,
+  # bin/episode check N: the release checklist, checked against YouTube (the
+  # API, or yt-dlp without a sign-in), Buzzsprout and the repo. Read-only. Each item is ✓ done,
   # ✗ not done (with what to do) or ? can't tell from here (check by hand).
   #
-  #   YouTube:    Unlisted, Descript's description with chapters, chapters
-  #               YouTube accepts, custom thumbnail
-  #   Buzzsprout: the audio-only export arrived, chapters pasted
+  #   YouTube:    Unlisted (or scheduled), description with chapters YouTube
+  #               accepts, custom thumbnail
+  #   Buzzsprout: the audio arrived, chapters set
   #   Website:    post imported (no TODOs, transcript, thumbnail, share
   #               card), committed and pushed
   #   Release:    post, Buzzsprout and YouTube all set to the release slot
@@ -76,6 +76,10 @@ module Pingback
       label = "Unlisted on YouTube"
       return item(:todo, label, "no youtube_id in the post") unless @ep["youtube_id"]
       return item(:unknown, label, "Private; fine if it's scheduled in Studio, otherwise set it to Unlisted") unless @video
+      return item(:ok, label, "scheduled (Private until #{@video['publish_at']})") if @video["publish_at"]
+      if @video["availability"] == "private"
+        return item(:todo, label, "Private and not scheduled; `bin/episode publish #{@n}` schedules it")
+      end
 
       item(:ok, label, @video["availability"])
     end
@@ -85,7 +89,7 @@ module Pingback
       return item(:unknown, label, private_video) unless @video
 
       text = @video["description"].to_s.strip
-      return item(:todo, label, "empty; paste Descript's description (with chapters) in Studio: #{studio_url}") if text.empty?
+      return item(:todo, label, "empty; `bin/episode sync #{@n}` sets it") if text.empty?
 
       item(:ok, label, "#{text.lines.size} lines")
     end
@@ -102,7 +106,7 @@ module Pingback
       return item(:todo, label, "#{problem} (#{studio_url})") if problem
 
       local = Array(@ep["chapters"]).size
-      item(:ok, label, "#{starts.size}#{local == starts.size ? '' : " (the post has #{local}: re-run `bin/episode new` or fix by hand)"}")
+      item(:ok, label, "#{starts.size}#{local == starts.size ? '' : " (the post has #{local}: `bin/episode sync #{@n}`)"}")
     end
 
     def youtube_link
@@ -110,15 +114,20 @@ module Pingback
       return item(:unknown, label, private_video) unless @video
       return item(:ok, label) if @video["description"].to_s.include?(episode_url)
 
-      item(:todo, label, "`bin/episode sync #{@n}` copies the full description; paste it in Studio: #{studio_url}")
+      item(:todo, label, "`bin/episode sync #{@n}` sets the full description")
     end
 
     def youtube_scheduled
       label = "YouTube scheduled"
       return item(:unknown, label, "the video is Private; confirm in Studio it's scheduled for #{local_release}") unless @video
       return item(:ok, label, "public") if @video["availability"] == "public"
+      if @video["publish_at"]
+        return item(:ok, label, local_release) if Time.parse(@video["publish_at"]) == @release
 
-      item(:todo, label, "still #{@video['availability']}; schedule it in Studio for #{local_release}: #{studio_url}")
+        return item(:todo, label, "set for #{@video['publish_at']}, not the post's #{@release.utc.iso8601}; `bin/episode publish #{@n}`")
+      end
+
+      item(:todo, label, "still #{@video['availability']}; `bin/episode publish #{@n}` schedules it for #{local_release}")
     end
 
     # --- Buzzsprout ---
@@ -127,7 +136,7 @@ module Pingback
       return @remote if defined?(@remote)
 
       @remote = if !@ep["buzzsprout_id"]
-                  @bz_error = "not linked; run `bin/episode link #{@n}` after exporting from Descript"
+                  @bz_error = "not linked; export the audio privately to Buzzsprout from Descript, then `bin/episode link #{@n}`"
                   nil
                 else
                   bz = @buzzsprout.respond_to?(:call) ? @buzzsprout.call : @buzzsprout
@@ -146,7 +155,7 @@ module Pingback
       return bz_unknown(label) unless remote
 
       length = remote["duration"].to_i
-      return item(:todo, label, "no audio yet (export the audio-only duplicate from Descript)") if remote["audio_url"].to_s.empty? || length.zero?
+      return item(:todo, label, "no audio yet; export it to Buzzsprout from Descript") if remote["audio_url"].to_s.empty? || length.zero?
 
       video = @video && @video["duration"].to_i
       if video&.positive? && (length - video).abs > LENGTH_SLACK
@@ -172,7 +181,7 @@ module Pingback
               else ""
               end
       item(:todo, label, "#{matching} of #{want.size} match the post#{first}; " \
-                         "paste the chapter timeline, or `bin/episode sync #{@n}`")
+                         "`bin/episode sync #{@n}` sets them")
     end
 
     def buzzsprout_scheduled

@@ -47,6 +47,18 @@ class NewEpisodeTest < Minitest::Test
     assert_includes @cmd, "--dump-single-json"
   end
 
+  # Chapters come from the transcript now (Claude drafts them), so a video
+  # without chapters leaves a TODO; the thumbnail headline is a TODO too.
+  def test_without_youtube_chapters_chapters_are_left_to_draft
+    @runner = ->(*) { [JSON.generate(INFO.merge("chapters" => nil)), true] }
+    raw = File.read(scaffold)
+    assert_match(/^chapters: \[\]\s+# TODO: chapters from the transcript/, raw)
+  end
+
+  def test_asks_for_a_thumbnail_headline
+    assert_match(/TODO/, front(scaffold)["thumbnail_text"])
+  end
+
   def test_refuses_to_overwrite_an_existing_episode
     File.write(File.join(@root, "_posts/2026-10-23-episode-4.md"), "---\nepisode: 4\n---\n")
     assert_raises(Pingback::NewEpisode::Error) { scaffold }

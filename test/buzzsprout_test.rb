@@ -88,16 +88,9 @@ class SecretsTest < Minitest::Test
     assert_equal [["op", "read", "op://Pingback Podcast/Descript/Buzzsprout API token"]], calls
   end
 
-  def test_descript_token_is_a_field_on_the_descript_login_item
-    calls = []
-    runner = ->(*cmd) { calls << cmd; ["dtok\n", true] }
-    assert_equal "dtok", Pingback::Secrets.new(runner: runner, env: {}, key_file: NO_KEY, token_dir: NO_KEY).fetch(:descript)
-    assert_equal [["op", "read", "op://Pingback Podcast/Descript/Descript website deploy API token"]], calls
-  end
-
   def test_environment_variable_wins
     runner = ->(*) { flunk "op should not run" }
-    assert_equal "envtok", Pingback::Secrets.new(runner: runner, env: { "PINGBACK_DESCRIPT_TOKEN" => "envtok" }).fetch(:descript)
+    assert_equal "envtok", Pingback::Secrets.new(runner: runner, env: { "PINGBACK_BUZZSPROUT_TOKEN" => "envtok" }).fetch(:buzzsprout)
   end
 
   def test_explains_how_to_fix_a_failed_read
@@ -141,6 +134,45 @@ class SecretsTest < Minitest::Test
       assert_equal "s3cret", Pingback::Secrets.new(runner: runner, env: {}, key_file: key, token_dir: NO_KEY).fetch(:buzzsprout)
       assert_equal [[{ "OP_SERVICE_ACCOUNT_TOKEN" => "ops_abc" }, "op", "read",
                      "op://Pingback Podcast/Descript/Buzzsprout API token"]], calls
+    end
+  end
+
+  # YouTube: the Pingback Podcast Google account's OAuth client and refresh
+  # token, on a "YouTube" item in the same vault.
+  # The pipeline talks to Buzzsprout and YouTube only.
+  def test_only_buzzsprout_and_youtube_keys
+    assert_equal %i[buzzsprout youtube_client_id youtube_client_secret youtube_refresh], Pingback::Secrets::ITEMS.keys
+  end
+
+  def test_youtube_keys_live_on_a_youtube_item
+    calls = []
+    runner = ->(*cmd) { calls << cmd; ["v\n", true] }
+    secrets = Pingback::Secrets.new(runner: runner, env: {}, key_file: NO_KEY, token_dir: NO_KEY)
+    %i[youtube_client_id youtube_client_secret youtube_refresh].each { |k| secrets.fetch(k) }
+    assert_equal ["op://Pingback Podcast/YouTube/Client ID", "op://Pingback Podcast/YouTube/Client secret",
+                  "op://Pingback Podcast/YouTube/Refresh token"], calls.map(&:last)
+  end
+
+  # Greg's 1Password is a separate account: he pastes each key once
+  # (`bin/episode keys`) and it's saved where fetch looks first.
+  def test_save_writes_a_private_token_file_that_fetch_reads
+    Dir.mktmpdir do |dir|
+      token_dir = File.join(dir, "pingback")
+      secrets = Pingback::Secrets.new(runner: ->(*) { flunk "op should not run" }, env: {}, key_file: NO_KEY, token_dir: token_dir)
+      path = secrets.save(:youtube_refresh, " 1//rt \n")
+      assert_equal File.join(token_dir, "youtube_refresh-token"), path
+      assert_equal 0o600, File.stat(path).mode & 0o777
+      assert_equal 0o700, File.stat(token_dir).mode & 0o777
+      assert_equal "1//rt", secrets.fetch(:youtube_refresh)
+    end
+  end
+
+  def test_saved_lists_which_keys_are_on_this_machine
+    Dir.mktmpdir do |dir|
+      secrets = Pingback::Secrets.new(runner: ->(*) { flunk }, env: {}, key_file: NO_KEY, token_dir: dir)
+      secrets.save(:buzzsprout, "b")
+      assert secrets.saved?(:buzzsprout)
+      refute secrets.saved?(:youtube_refresh)
     end
   end
 

@@ -9,7 +9,7 @@
 #   3. Every episode's share card exists and is committed
 #   4. Episodes dated in the future are scheduled: listed, left out of the
 #      build, and deployed by the release timer workflow at its date
-#      Chapters are in order; chapter and moment times fall inside the episode;
+#      Chapters are in order and meet YouTube's rules (0:00 first, >= 3, >= 10 s apart); chapter and moment times fall inside the episode;
 #      every moment has committed art; topic slugs exist in _data/topics.yml;
 #      no TODOs left from `bin/episode new`
 #   5. Every internal link and image in the built site resolves
@@ -20,6 +20,7 @@ require "date"
 require "time"
 require "tmpdir"
 require "open3"
+require_relative "../lib/pingback/youtube_text"
 
 ROOT = File.expand_path("..", __dir__)
 Dir.chdir(ROOT)
@@ -68,6 +69,11 @@ Dir.mktmpdir("pingback-ci") do |site|
     chapter_secs = Array(fm["chapters"]).map { |c| to_secs.call(c["t"]) }
     failures << "#{name}: chapters are not in time order" unless chapter_secs == chapter_secs.sort
     failures << "#{name}: a chapter starts after the episode ends (#{fm["duration"]})" if chapter_secs.any? { |c| c > limit }
+    begin
+      Pingback::YoutubeText.check_chapters!(Array(fm["chapters"]))
+    rescue Pingback::YoutubeText::Error => e
+      failures << "#{name}: #{e.message}"
+    end
     Array(fm["moments"]).each.with_index(1) do |m, i|
       failures << "#{name}: moment #{i} at #{m["t"]} is after the episode ends (#{fm["duration"]})" if to_secs.call(m["t"]) > limit
       %w[title quote].each { |k| failures << "#{name}: moment #{i} has no #{k}" if m[k].to_s.strip.empty? }

@@ -117,6 +117,27 @@ class ReleaseCheckTest < Minitest::Test
     assert_match(/\?/, line(out, "YouTube scheduled"))
   end
 
+  # Through the YouTube API a scheduled (Private + publishAt) video can be
+  # read, so the schedule is checked instead of left as "?".
+  def test_video_scheduled_for_the_release_passes
+    ok, out = check(video: @video.merge("availability" => "private", "publish_at" => "2026-11-02T10:00:00Z"))
+    assert ok, out
+    assert_match(/✓.*scheduled/, line(out, "Unlisted on YouTube"))
+    assert_match(/✓/, line(out, "YouTube scheduled"))
+  end
+
+  def test_video_scheduled_for_another_time_is_flagged
+    ok, out = check(video: @video.merge("availability" => "private", "publish_at" => "2026-11-09T10:00:00Z"))
+    refute ok
+    assert_match(/✗.*2026-11-09T10:00:00Z.*bin\/episode publish 5/, line(out, "YouTube scheduled"))
+  end
+
+  def test_private_video_without_schedule_is_flagged
+    ok, out = check(video: @video.merge("availability" => "private"))
+    refute ok
+    assert_match(/✗/, line(out, "Unlisted on YouTube"))
+  end
+
   def test_buzzsprout_audio_missing_or_wrong_length_and_chapters_not_pasted
     @bz.ep = @bz.ep.merge("audio_url" => nil, "duration" => 0)
     @bz.chapter_list = []

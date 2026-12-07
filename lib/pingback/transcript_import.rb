@@ -20,13 +20,33 @@ module Pingback
       JSON.parse(res.body)
     end
 
-    def initialize(root:, fetch: ->(url) { TranscriptImport.http_json(url) })
+    def initialize(root:, fetch: ->(url) { TranscriptImport.http_json(url) }, sleeper: ->(s) { sleep(s) })
       @root = root
       @fetch = fetch
+      @sleeper = sleeper
       @config = YAML.safe_load_file(File.join(root, "_config.yml")) || {}
     end
 
-    def run(number)
+    # wait: keep retrying for up to this many seconds while Buzzsprout is
+    # still transcribing a fresh upload.
+    def run(number, wait: 0, poll: 60)
+      waited = 0
+      begin
+        import(number)
+      rescue Error => e
+        raise if e.message.start_with?("no post", "episode #{number} has no", "_config.yml")
+        raise Error, "#{e.message}; Buzzsprout's transcript is still not ready after #{waited}s" if waited >= wait && wait.positive?
+        raise if waited >= wait
+
+        @sleeper.call(poll)
+        waited += poll
+        retry
+      end
+    end
+
+    private
+
+    def import(number)
       episode = EpisodeFile.find(@root, number) or raise Error, "no post for episode #{number} in _posts/"
       id = episode["buzzsprout_id"] or raise Error, "episode #{number} has no buzzsprout_id"
       show = @config["buzzsprout_podcast_id"] or raise Error, "_config.yml has no buzzsprout_podcast_id"
@@ -38,8 +58,6 @@ module Pingback
 
       write(number, "source" => "buzzsprout", "turns" => turns.map { |t| t.transform_keys(&:to_s) })
     end
-
-    private
 
     def write(number, data)
       dir = File.join(@root, "_data", "transcripts")

@@ -9,7 +9,8 @@ require_relative "transcript"
 module Pingback
   # Scaffolds _posts/YYYY-MM-DD-episode-N.md from the episode's YouTube video
   # (yt-dlp works for unlisted videos too). The date is a placeholder until
-  # the Buzzsprout release time is known; TODOs mark what's left to write.
+  # the release time is known; TODOs mark what's left to write (chapters
+  # too, unless the video already has them).
   class NewEpisode
     class Error < StandardError; end
 
@@ -46,7 +47,8 @@ module Pingback
         guests: []
         youtube_id: #{info.fetch('id')}
         description: "TODO: one or two sentences for cards, SEO and the share card."
-        #{chapters.any? ? "chapters:\n#{chapters.join("\n")}" : 'chapters: []'}
+        thumbnail_text: "TODO: 2-5 word thumbnail headline"
+        #{chapters.any? ? "chapters:\n#{chapters.join("\n")}" : 'chapters: []  # TODO: chapters from the transcript'}
         ---
         TODO: show notes.
       MD

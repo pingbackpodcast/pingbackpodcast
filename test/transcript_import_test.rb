@@ -72,4 +72,30 @@ class TranscriptImportTest < Minitest::Test
     end
     assert_match(/buzzsprout_id/, error.message)
   end
+
+  # Right after the audio upload Buzzsprout is still transcribing: --wait
+  # keeps asking (the pipeline then needs no babysitting).
+  def test_wait_retries_until_the_transcript_is_ready
+    calls = 0
+    good = @fetch
+    fetch = lambda do |url|
+      calls += 1
+      raise Pingback::TranscriptImport::Error, "GET #{url} returned 404" if calls < 3
+
+      good.call(url)
+    end
+    slept = []
+    path = Pingback::TranscriptImport.new(root: @root, fetch: fetch, sleeper: ->(s) { slept << s })
+                                     .run(2, wait: 600, poll: 60)
+    assert File.exist?(path)
+    assert_equal [60, 60], slept
+  end
+
+  def test_wait_gives_up_after_the_limit
+    fetch = ->(url) { raise Pingback::TranscriptImport::Error, "GET #{url} returned 404" }
+    error = assert_raises(Pingback::TranscriptImport::Error) do
+      Pingback::TranscriptImport.new(root: @root, fetch: fetch, sleeper: ->(_) {}).run(2, wait: 120, poll: 60)
+    end
+    assert_match(/still not ready/, error.message)
+  end
 end

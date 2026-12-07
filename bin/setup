@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# One-time setup for a fresh clone.
+# One-time setup for a fresh clone (Joel or Greg): gems, the pre-push guard,
+# the `pingback-deploy` command, the tools the episode pipeline uses, and
+# the API keys.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -10,4 +12,29 @@ bundle install
 echo "== Enabling the pre-push guard (runs bin/ci before every push)"
 git config core.hooksPath .githooks
 
-echo "Done. Run: bundle exec jekyll serve"
+echo "== Installing the pingback-deploy command"
+mkdir -p "$HOME/.local/bin"
+ln -sf "$PWD/bin/pingback-deploy" "$HOME/.local/bin/pingback-deploy"
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) echo "   add ~/.local/bin to your PATH" ;; esac
+
+echo "== Checking tools"
+missing=()
+for tool in yt-dlp ffmpeg magick gh claude; do
+  command -v "$tool" >/dev/null 2>&1 || missing+=("$tool")
+done
+command -v chromium >/dev/null 2>&1 || command -v google-chrome-stable >/dev/null 2>&1 ||
+  command -v google-chrome >/dev/null 2>&1 || missing+=("chromium")
+command -v wl-copy >/dev/null 2>&1 || command -v xclip >/dev/null 2>&1 || missing+=("wl-clipboard or xclip")
+if ((${#missing[@]})); then
+  echo "   missing: ${missing[*]}"
+  echo "   (Arch/Omarchy: sudo pacman -S yt-dlp ffmpeg imagemagick github-cli chromium wl-clipboard)"
+else
+  echo "   all there"
+fi
+
+echo "== API keys"
+echo "   Keys are read from ~/.config/pingback/ first, then 1Password (vault \"Pingback Podcast\")."
+echo "   If your 1Password can't see that vault, open the items shared with you and paste each key:"
+echo "     bin/episode keys"
+
+echo "Done. Start an episode with: pingback-deploy"

@@ -133,13 +133,12 @@ class PublisherTest < Minitest::Test
     File.write(File.join(@root, "_config.yml"), "buzzsprout_locked_through: #{n}\n", mode: "a")
   end
 
-  def test_locked_episodes_refuse_sync_publish_and_audio_without_asking_for_a_token
+  def test_locked_episodes_refuse_sync_and_publish_without_asking_for_a_token
     lock_through(3)
     asked = false
     factory = -> { asked = true; Pingback::Buzzsprout.new(podcast_id: "1", token: "t", http: FakeHttp.new) }
     p = Pingback::Publisher.new(root: @root, buzzsprout: factory, out: StringIO.new)
-    [-> { p.sync(3) }, -> { p.publish(3) },
-     -> { p.publish_audio(3, descript_link: "x", descript: -> { flunk }, downloader: ->(*) { flunk }) }].each do |call|
+    [-> { p.sync(3) }, -> { p.publish(3) }].each do |call|
       error = assert_raises(Pingback::Publisher::Error) { call.call }
       assert_match(/episode 3 is locked/, error.message)
     end
@@ -158,7 +157,7 @@ class PublisherTest < Minitest::Test
     assert_equal 1, @clipboard.size
   end
 
-  # Hosts publish the audio privately to Buzzsprout from Descript; the
+  # Hosts export the audio privately to Buzzsprout from Descript; the
   # pipeline finds that episode by its number in the title.
   def four(extra = "")
     File.write(File.join(@root, "_posts/2026-10-24-episode-4.md"), "---\ntitle: Four\nepisode: 4\n#{extra}---\nNotes.\n")
@@ -207,5 +206,76 @@ class PublisherTest < Minitest::Test
     File.write(File.join(@root, "_posts/2026-10-23-episode-4.md"), "---\ntitle: Four\nepisode: 4\n---\n")
     error = assert_raises(Pingback::Publisher::Error) { publisher(FakeHttp.new).sync(4) }
     assert_match(/buzzsprout_id/, error.message)
+  end
+
+  # With the YouTube API (the Pingback Podcast Google account), sync and
+  # publish fill in YouTube too: nothing to paste in Studio.
+  class FakeYoutube
+    attr_reader :calls
+
+    def initialize(video = {}) = (@video = video; @calls = [])
+    def video(id) = (@calls << [:video, id]; @video)
+    def update_details(id, title:, description:) = @calls << [:details, id, title, description]
+    def set_thumbnail(id, path) = @calls << [:thumbnail, id, path]
+    def schedule(id, at) = @calls << [:schedule, id, at]
+  end
+
+  def youtube_publisher(http, youtube)
+    @out = StringIO.new
+    bz = Pingback::Buzzsprout.new(podcast_id: "2443886", token: "tok", http: http)
+    Pingback::Publisher.new(root: @root, buzzsprout: bz, youtube: youtube, clipboard: ->(t) { @clipboard << t }, out: @out)
+  end
+
+  def test_sync_sets_youtube_title_description_and_thumbnail
+    thumb = File.join(@root, "assets/images/episodes/episode-3.jpg")
+    FileUtils.mkdir_p(File.dirname(thumb))
+    File.write(thumb, "JPEG")
+    yt = FakeYoutube.new
+    youtube_publisher(FakeHttp.new([200, remote], [200, remote], [200, []]), -> { yt }).sync(3)
+    details = yt.calls.find { |c| c.first == :details }
+    assert_equal ["yW4oRzt9AqE", "Sam Ruby on Roundhouse"], details[1, 2]
+    assert_match(/^0:00 Welcome$/, details[3])
+    assert_includes yt.calls, [:thumbnail, "yW4oRzt9AqE", thumb]
+    assert_empty @clipboard, "nothing to paste"
+    assert_match(/YouTube: title, description \(3 chapters\) and thumbnail set/, @out.string)
+  end
+
+  def test_sync_without_a_thumbnail_says_so
+    yt = FakeYoutube.new
+    youtube_publisher(FakeHttp.new([200, remote], [200, remote], [200, []]), yt).sync(3)
+    refute(yt.calls.any? { |c| c.first == :thumbnail })
+    assert_match(/no thumbnail yet.*bin\/episode thumbnail 3/, @out.string)
+  end
+
+  def test_dry_run_reports_youtube_changes_without_writing
+    yt = FakeYoutube.new("snippet" => { "title" => "Episode 3", "description" => "" })
+    youtube_publisher(FakeHttp.new([200, remote], [200, []]), yt).sync(3, dry_run: true)
+    assert_equal [[:video, "yW4oRzt9AqE"]], yt.calls
+    assert_match(/YouTube: would set title "Episode 3" -> "Sam Ruby on Roundhouse" and the description/, @out.string)
+  end
+
+  def test_publish_schedules_youtube_at_the_post_date
+    yt = FakeYoutube.new
+    youtube_publisher(FakeHttp.new([200, remote("private" => false)]), yt).publish(3)
+    assert_equal [[:schedule, "yW4oRzt9AqE", Time.parse("2026-10-16 23:00:00 -0700")]], yt.calls
+    assert_match(/^YouTube: public$/, @out.string, "the post date has passed")
+  end
+
+  def test_youtube_errors_become_publisher_errors
+    yt = Object.new
+    def yt.schedule(*) = raise(Pingback::Youtube::Error, "YouTube returned 403: Forbidden")
+    error = assert_raises(Pingback::Publisher::Error) do
+      youtube_publisher(FakeHttp.new([200, remote("private" => false)]), yt).publish(3)
+    end
+    assert_match(/403/, error.message)
+  end
+
+  def test_sync_checks_youtube_limits_before_touching_buzzsprout
+    File.write(File.join(@root, "_posts/2026-10-16-episode-3.md"),
+               File.read(File.join(@root, "_posts/2026-10-16-episode-3.md")).sub("Sam Ruby on Roundhouse", "x" * 101))
+    http = FakeHttp.new([200, remote])
+    error = assert_raises(Pingback::Publisher::Error) { youtube_publisher(http, FakeYoutube.new).sync(3) }
+    assert_match(/100/, error.message)
+    refute(http.requests.any? { |r| r[:method] == :patch }, "Buzzsprout untouched")
   end
 end
