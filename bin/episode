@@ -112,6 +112,7 @@ end
 # One-time: the browser consent screen (sign in as the Pingback Podcast
 # Google account, pick the channel), caught on a loopback port.
 def youtube_login
+  $stdout.sync = true # the sign-in link must show up while it waits
   secrets = Pingback::Secrets.new
   login = Pingback::Youtube::Login.new(client_id: secrets.fetch(:youtube_client_id),
                                        client_secret: secrets.fetch(:youtube_client_secret))
