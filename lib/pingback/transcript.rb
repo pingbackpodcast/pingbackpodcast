@@ -39,6 +39,9 @@ module Pingback
       end
     end
 
+    # "1:59" / "1:02:03" -> seconds
+    def seconds(clock) = clock.to_s.split(":").map(&:to_i).reduce(0) { |a, b| a * 60 + b }
+
     def clock(seconds)
       s = seconds.to_i
       h, rem = s.divmod(3600)

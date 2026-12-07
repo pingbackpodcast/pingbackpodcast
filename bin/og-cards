@@ -15,13 +15,12 @@ require "date"
 require "cgi"
 require "tmpdir"
 require "fileutils"
+require_relative "../lib/pingback/card_renderer"
 
 ROOT    = File.expand_path("..", __dir__)
 OUT_DIR = File.join(ROOT, "assets/images/og")
 MOMENT_DIR = File.join(ROOT, "assets/images/moments")
 ART     = File.join(ROOT, "assets/images/cover.jpg")
-CHROME  = %w[chromium google-chrome-stable google-chrome].find { |b| system("command -v #{b} >/dev/null 2>&1") } or
-  abort "Needs Chromium or Chrome on PATH."
 
 config = YAML.safe_load_file(File.join(ROOT, "_config.yml"), permitted_classes: [Date, Time])
 only   = ARGV.first&.to_i
@@ -77,18 +76,10 @@ def moment_page(episode, time)
 end
 
 def render(html, out, size: "1200,630", quiet: false)
-  Dir.mktmpdir do |dir|
-    src = File.join(dir, "card.html")
-    File.write(src, html)
-    # A temp XDG_CONFIG_HOME keeps Arch's wrapper from adding the user's
-    # chromium-flags.conf (--remote-debugging-port there keeps headless
-    # Chromium running after the screenshot).
-    ok = system({ "XDG_CONFIG_HOME" => dir }, CHROME, "--headless", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
-                "--allow-file-access-from-files", "--virtual-time-budget=8000", "--window-size=#{size}",
-                "--screenshot=#{out}", "file://#{src}", out: File::NULL, err: File::NULL)
-    abort "Chromium failed rendering #{out}" unless ok && File.exist?(out)
-  end
+  Pingback::CardRenderer.render(html, out, size: size)
   puts "wrote #{out.delete_prefix("#{ROOT}/")}" unless quiet
+rescue Pingback::CardRenderer::Error => e
+  abort e.message
 end
 
 FileUtils.mkdir_p(OUT_DIR)
@@ -123,11 +114,7 @@ Dir[File.join(ROOT, "_posts/*.md")].sort.each do |path|
   moments = Array(fm["moments"])
   moments.each.with_index(1) do |m, i|
     out = File.join(MOMENT_DIR, "episode-#{num}-#{i}.jpg")
-    Dir.mktmpdir do |tmp|
-      png = File.join(tmp, "moment.png")
-      render(moment_page(num, m["t"]), png, size: "480,640", quiet: true)
-      system("magick", png, "-strip", "-quality", "84", out, exception: true)
-    end
+    render(moment_page(num, m["t"]), out, size: "480,640", quiet: true)
     puts "wrote #{out.delete_prefix("#{ROOT}/")}"
   end
   Dir[File.join(MOMENT_DIR, "episode-#{num}-*.{png,jpg}")].each do |stale|
