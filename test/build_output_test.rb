@@ -5,7 +5,7 @@ require_relative "../lib/pingback/schedule"
 
 # Only the website goes in the build: tooling, tests and docs stay private.
 class BuildOutputTest < SiteTest
-  PRIVATE = %w[bin lib test docs _plugins .githooks .claude CLAUDE.md Gemfile].freeze
+  PRIVATE = %w[bin lib test docs _plugins .githooks .claude CLAUDE.md README.md Gemfile].freeze
 
   def test_tooling_is_not_published
     PRIVATE.each do |name|
