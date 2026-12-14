@@ -1,0 +1,2375 @@
+{
+  "source": "buzzsprout",
+  "turns": [
+    {
+      "speaker": "Greg Molnar",
+      "t": 20.8,
+      "text": "Carmine. How are you today?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 22.5,
+      "text": "Hi. Good. How are you? It's been a while, actually. I haven't seen you for, like, a year"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 27.1,
+      "text": "Yes, yes. Yeah, last time we met was at EuroKU in Portugal"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 31.1,
+      "text": "That's crazy. That was my first Ruby Conference."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 34.1,
+      "text": "Really?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 34.8,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 35.8,
+      "text": "Huh, I"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 36.9,
+      "text": "So I, I'm back in Ruby since end of 2024, and then I created Ruby LLM in 2025, and then, you know, everything else started"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 47.4,
+      "text": "Yeah, now you are going to all the conferences almost, huh?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 50.6,
+      "text": "Yeah, I'm second. I'm second. There's Marco that goes to all the conferences."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 54.9,
+      "text": "Nobody can beat Marco,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 56.1,
+      "text": "No, I think so."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 58.3,
+      "text": "Yeah,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 58.7,
+      "text": "I mean, he made the whole thing, right? He made, uh, rubyevents.org, so"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 63.3,
+      "text": "Yep"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 64.8,
+      "text": "really into this"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 66.6,
+      "text": "Yeah, yeah. But I think conferences are good. But I don't like the travel part,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 71.1,
+      "text": "Oh, really?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 71.8,
+      "text": "like to be there. I hate traveling, especially long travels. Uh,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 76.4,
+      "text": "Yeah, and you don't live in a place that it's easy to travel from, I guess"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 80.2,
+      "text": "It's not that hard to travel from here,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 82.5,
+      "text": "Mm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 82.8,
+      "text": "it's just I'm think I'm getting old. So everything over six hours feels long. And"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 89.1,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 89.7,
+      "text": "I go is, like, yeah, at least six hours"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 93.3,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 94.7,
+      "text": "But yeah,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 95.2,
+      "text": "Yeah, it is"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 96.2,
+      "text": "Berlin is well, better connected than I am"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 99.5,
+      "text": "Yeah, it's kind of in the center, right? So it's, uh, it's better. But it doesn't have the best airport. I think it's, um, one of the worst connected airports from a capital city. Like, every single time I have to go abroad, it's been through another thing. So it's gonna be either, like, Amsterdam, Reykjavik, you know. It's a little bit annoying."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 120.2,
+      "text": "Interesting."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 121.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 122.0,
+      "text": "uh, are you going to the conference in Berlin in March, right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 126.7,
+      "text": "of course. Of course. I may actually do a workshop"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 131.1,
+      "text": "Nice."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 132.3,
+      "text": "Yeah, I don't know"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 133.5,
+      "text": "Like, uh, React frontends or...?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 138.1,
+      "text": "Definitely not React frontend, I can tell you that. But yeah, things are going at, like, 10 times the speed right now, maybe, like, even 100 times the speed. So I don't really know what's gonna be in March."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 152.1,
+      "text": "About"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 152.5,
+      "text": "same thing for Yeah, I guess there's gonna be some AI connected to it, um, either by building something or something built with AI. I don't know. I really don't know. Um, same thing with the keynote at Tropical on Rails. I mean, it's, uh, it's such a wild time that I wanna have, like, the latest, you know, thoughts and opinions, and then put them on stage. Yeah. It's gonna be interesting"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 179.8,
+      "text": "to, you need to prepare a talk a week before the conference"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 182.2,
+      "text": "Yeah, basically. I'm gonna take a page from, uh, DHH's book about, you know, how he did it at the last time."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 190.1,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 190.5,
+      "text": "Maybe the content's gonna be different."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 192.9,
+      "text": "TropiCal will be fun. I've been there... Was it this year?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 197.6,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 197.8,
+      "text": "this year. Oh, geez, time flies. I'm confused with the fucking years now."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 202.7,
+      "text": "I know, I know. It, I think it's AI"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 205.0,
+      "text": "year I, I went and it was a really good conference. I really liked it"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 208.2,
+      "text": "Mm-hmm. Yeah, I heard the production quality's amazing. I've never been to Rails World. I hope that this year works out"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 214.5,
+      "text": "Yeah. Well, that's the next year. Yeah, right? Uh, we are"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 219.2,
+      "text": "Yeah, this year, I mean 2027"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 221.3,
+      "text": "it's, it's still next year, but in a few weeks it's, it's"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 223.5,
+      "text": "Yeah, yeah, yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 225.1,
+      "text": "It's confusing time, December"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 228.2,
+      "text": "No, time has been flying like crazy. I think, uh, with the amount of things that we can do these days, I don't think it feels the same"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 236.8,
+      "text": "Yeah, true. True, but so my thing is with these whole AIs, uh, I-- W- My problem is like even before this was a thing for me, to get something to ninety percent is easy, but the last fucking ten percent is a struggle. And I think AI didn't really fix that, at least for me. I get the ninet- to ninety percent super fast, much faster than before, but the last ten percent is still a bloody struggle"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 264.9,
+      "text": "First of all, really happy that you're using AI. I think you were trying to not use it so much for the last, at least from the last time I saw you."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 274.2,
+      "text": "Yes. I'm a late-- I'm always a bit late to things, I think, and maybe it's bad, maybe it's good, I don't know. But I don't think I lost out on anything because I'm just joining late to the party, and I just, I don't know a bunch of things which people used before, but what am I... The thing with AI is like, you know, even the hardness and everything, they are coming and going, and what am I gonna lose if I didn't use whatever was the thing six months ago, right? It's, I just use whatever is, is currently doing the best job, if there is even such a thing"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 306.2,
+      "text": "Yeah. Uh, there is some edge into, like, taking things carefully and, uh, thinking things through."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 313.2,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 313.8,
+      "text": "I guess you don't burn out that easily, and you can enjoy your life outside and have your chickens and your family and"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 320.5,
+      "text": "Yes."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 321.4,
+      "text": "yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 322.0,
+      "text": "Yeah. Oh, and I also, I don't understand the thing when people say, uh, uh, pretty much everybody I ask says that they work more since they use AI."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 330.8,
+      "text": "Same"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 332.1,
+      "text": "I think I work less."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 335.6,
+      "text": "Well, that's good. See, like, you're just the, uh, healthy AI user. Um, I, I'm definitely working a lot more. Um, I think I probably do, like, 14 hours days easily every single day pretty much"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 350.9,
+      "text": "and like the last quarter of the year I always work a lot, but-- and I work a lot, but I don't think I... Uh, maybe a little bit more, but it's not because of AI, it's just because there is more things to do. But I think actually like, uh, getting the same stuff done is much less work, so I don't"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 365.5,
+      "text": "Oh, yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 366.4,
+      "text": "much more things and in the end I work a little less than I did before. And I work on different things. All the, all the, um, what's the word? All the, all the annoying things, all the little things which is not so much fun, you can automate it away. It's, uh, you can focus on things you, you actually enjoy more, at least in my experience."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 387.0,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 387.5,
+      "text": "with security, it's, uh, all the, the shitty parts can be just automated away"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 393.7,
+      "text": "Yeah. No, for me it's been, like, really crazy 'cause I wanna do a lot of things, and so I've been working on quite a few projects at the same time. And, uh, when you do that, you know, you're splitting your attention quite a bit. Um, I'm still able to, like, do this, and sometimes people ask me, like, \"How do you do this?\" And my answer is, \"I don't know.\" Like, I have a lot of herder pains, and I just talk to the AI. I almost never type. Um, and, uh, there is one single agent per project most of the time. And, um, yeah, I don't know really what, what could be a, a really good advice for people. I guess just, um, do it and talk to the AI into what you wanna see. Um,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 437.6,
+      "text": "Interesting"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 438.4,
+      "text": "what you need really. That's, that's another thing. Uh, but yeah, I've been working on a lot of things at the same time, which makes it, um, a little bit crazy, um, 'cause I wake up in the morning, I work on things, and then just, like, maybe I see some friends at the gym, and then I go to bed, and that's it. Like, this is my day"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 460.3,
+      "text": "Wow. Wow, you don't have kids, so"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 463.0,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 463.6,
+      "text": "animals like I do, so"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 465.7,
+      "text": "And that's also the edge, I guess, right? Which, uh, I can do right now and"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 470.2,
+      "text": "yeah, maybe that's why I don't work more than before because, I mean, I need to ha- live my life outside of work. So I, even if I would be, like, super enthusiastic about AI and try to get 10 times as much done, I, I need to live my, my other life as well. It's just impossible. I need to take care of my kids, right? And"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 489.1,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 489.6,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 490.2,
+      "text": "Yeah, which is great. I feel like,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 492.6,
+      "text": "sure-"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 493.7,
+      "text": "I, I would feel like I would miss out if I would not do this right now. Um, because I don't have, uh, kids at the moment, so I don't need to have, like, these, um, extra, um, errands that I need to run during the day, so I can just focus on what I wanna build."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 512.3,
+      "text": "Yeah. Well, that's"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 512.9,
+      "text": "And,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 513.6,
+      "text": "before family."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 514.9,
+      "text": "yeah. And,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 516.6,
+      "text": "would still be younger and childless, I would spend much more time working with tech"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 523.5,
+      "text": "Yeah. And I feel like I can, uh, perhaps by being more productive than anybody else, uh, have a little bit of an edge than most people. So this is kind of my strategy at the moment. This, this is why I'm able to do these things. I'm motivated towards that goal"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 540.6,
+      "text": "Yeah, but speaking is interesting for me because I s- I type, and the reason I type because I think I type faster than I speak."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 548.2,
+      "text": "No."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 549.0,
+      "text": "I can speak fast, but then nobody's gonna understand what I say because of my accent, right? Even"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 554.2,
+      "text": "But okay, so, uh, there is statistics about that, right? Like, I think we can speak around 220 words per minute. Maybe some people speak faster, some people speak slower. Uh, 220 words per minute on typing, that's, that's quite fast, man"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 569.3,
+      "text": "Yeah, I don't think I type that fa- But to me it feels I type faster."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 572.8,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 574.1,
+      "text": "Maybe I think, well, it's, it's not the actual typing per se. I think it's the thought"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 579.6,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 580.5,
+      "text": "out is faster through my fingers than through my mouth"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 584.2,
+      "text": "I see. Yeah. We tend to ramble a little bit l- more when we're just, uh, speaking, and then we edit our sentences when we type"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 594.3,
+      "text": "Exactly. So it would be more verbose if I"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 597.1,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 597.6,
+      "text": "type, I think. I don't know, but I, I experiment a little bit with, uh,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 600.8,
+      "text": "For sure. For sure. Uh, I also tried that, and I see that my sentences are much better when I just type them out"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 609.1,
+      "text": "Yeah, but it would definitely improve my verbal communication if I started to talk to AI because then you, right, you have to focus on getting better to get things across in speech."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 620.8,
+      "text": "If you, if you do focus. I feel like sometimes I'm so sloppy when I talk to AI that I'm like, \"Man, I should really, like, put more effort into this.\" But the AI is really good at understanding what I'm trying to say, so It's"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 637.6,
+      "text": "time. Sometimes for me it's a rollercoaster. Sometimes I'm like, \"How can this be so dumb?\" And sometimes like, \"Fuck, this is scary how good this shit is.\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 647.3,
+      "text": "Hmm. Interesting. Uh, when do you find it, uh, like really bad and, and when do you find it really good?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 655.2,
+      "text": "Hmm. Well, it's, it's, uh-- Actually, this is very interesting. Sometimes, you know, people complain about how, uh, AI is nerfed, the models are nerfed for whatever reason. And, uh, I, I t- I talked to Joel about this last week, that, uh, he, he was complaining about that. And around the same time, I was getting a lot of refusals for security stuff. So that might be something when they actually limit something on the, on their end, on the servers, where you are not getting the same results as you are used to. I didn't get worse results. It was just like a lot more, uh, uh, a lot more of the refusals, which I normally don't even get because I'm in their, uh, security program. Uh, but as to when I get bad results, it's just, it's just random."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 702.1,
+      "text": "Just on some days, I'm like, whatever I, I ask it to do, it-- Like I have to like clarify multiple things what I want because it's not getting... Actually, I just-- Before this call, I was, uh, asking, uh, Claude, yeah, it was, uh, Opus, to do something, and it was like responding to a completely different thing, and I just explained to it, \"Hey, motherfucker, this is not what I want. I want something else.\" And, uh, yeah, I don't know why it happens. But actually, I was asking him about-- I don't wanna give, give the details because it's a bit sensitive topic. But I asked him about the same thing a few weeks ago, and then actually it got it right for the first time. It was telling me, it was giving me res- a reply about the thing I meant. This is kind of a-- Yeah, it can be misunderstood. I, I agree on that top-- that part by, by anybody, even if a human, if I would've asked you about th-that project, you might have a different understanding than what I meant."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 756.6,
+      "text": "But the first time it got it right, second time it didn't. So I don't know."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 760.6,
+      "text": "It depends on, uh, what, how was the prompt, uh, and sometimes even by the random number generator, right? The, it's, there is, uh, they're still stochastic machines, so I, I don't think that when people say it's nerfed, it's really nerfed. It's usually just somebody's experience. Um, and um, I've heard that they're not nerfing the models anymore, although I did feel it in the past, and I think it was just before, uh, certain launches, which it would make a lot of sense to me because next to the launch you wanna, like, free up some GPU in order to run the new models, which are maybe, like, even bigger. Uh, but I have not felt that in a really, really long time, so I don't really know what people are talking about."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 806.4,
+      "text": "I think it's just random, um, things that happen. Also, these models, they get, like, all this context, right, from the entire chat. So when you have all that context, plus it's a stochastic model, how can you tell unless you do, like, a really thorough experiment with, like, thousands perhaps of exper- of, of tests? Um, that is, uh, yeah, that is hard to do, and I'm sure the people on Twitter that just post like, \"They, they nerfed the model,\" it's, they didn't do a proper evaluation."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 838.1,
+      "text": "Yeah, they nerfed the model and then they are using a prompt like, \"Hey, Claude, find all the vulnerabilities in this application. Make,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 844.6,
+      "text": "Yeah,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 845.0,
+      "text": "mistakes,\" and then"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 846.0,
+      "text": "exactly. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 846.9,
+      "text": "it's gonna give you a good result, right? Which"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 849.3,
+      "text": "Mm, yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 850.4,
+      "text": "bullshit. If you give a one-sentence instruction, it's actually like a human being. If you just give someone a one sentence, uh, to do something, probably they are not gonna do a good job, right? If you explain it better what you expect, then you're gonna get probably what you want because you explained what you want and what they should do."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 868.2,
+      "text": "Yeah, because we tie, like, our expe- our expectations are cert- are, you know, inside us, but if we don't actually, like, communicate it to anyone, how do they know what do they expect? I think that's actually something that I noticed a lot, especially with people that complain that AI is shit still. Um, I think it's becoming a minority these days, but, uh, they used to be a lot more vocal, and I think what's happening there is that they have an expectation of the code being, like, how, exactly how they want it, and the AI delivers some code, uh, that is not exactly how they want it, and actually I experienced that too. Um, I remember very, very clearly, like, once I asked, uh, to build a feature in Ruby LLM, and there was, like, one method that was in a public API, and I thought like, \"Nah, this method should be in a private API.\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 923.0,
+      "text": "But then I thought about it a little bit longer, and it kind of made sense to have it in a public API. You know? Maybe there is that, like, 10% of people that could use that. Uh, why not? And, um, my way, like, it would be, \"Oh, I should have the public API absolutely spotless without anything that is not needed more than, you know, like, 80% of the people should, should need this.\" No, it's not, it's not fair. Um, so I think sometimes we, we have expectations for AI that are just not fair"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 956.3,
+      "text": "True. We, I, but at least I'm like that. I have much higher expectations to software or anything tech than to humans"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 965.4,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 965.8,
+      "text": "whatever reason. I'm much more forgiving to a human, right? Because we always say humans makes mistakes. That's normal. That's in our nature. But if a fucking computer makes some mistakes, I'm like, \"What the hell is going on? How dare you make a mistake?\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 977.1,
+      "text": "Yeah, that's true. Me too"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 980.7,
+      "text": "yeah, for"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 981.7,
+      "text": "I, I think it's just, uh, empathy towards humans"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 985.1,
+      "text": "Yeah, probably that's in our nature. Otherwise, you would-- we wouldn't exist because we would"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 988.8,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 989.1,
+      "text": "other, right? Out of rage when"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 991.7,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 992.2,
+      "text": "up something."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 993.5,
+      "text": "Our moms used to tell us probably like, \"Hey, be nice to, to, uh, your friends and the people around you,\" but they never told us be nice to the AI."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1002.0,
+      "text": "Yeah, true. Yeah, I have"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1003.5,
+      "text": "Not yet"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1004.2,
+      "text": "life, real life example actually. Now we are getting our solar system ex-expanded or extended, and man, the workers, they drive me nuts because they cannot do things in the correct fucking order. As it's like they, they wanna shut down the power in the morning when they only gonna touch the inverters in the afternoon. I'm like, \"Why the fuck don't you leave the inverter there? Why do you wanna cut the power until you actually have to cut the power, right?\" It just doesn't make sense to me. And then they even left me yesterday without power. But they left, they, they left, they finished for the day, and they said, \"Oh yeah, we are not sure you can charge the batteries from the car.\" And of course, they didn't do shit during the day, so I could- these, the, the panels were not connected. And then they were like, \"Oh, your battery's around 30%, so it might be fine, but there's a communication error, so we don't know something is up with the system.\""
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1054.2,
+      "text": "So they left at 4:30. 7:30, the power goes out. I'm like, \"What the fuck?\" And it's pitch dark. I go out, I check it. I see the batteries still have, have, uh, charge. I'm like, \"What the fuck is going on?\" Anyways, long story short, I had to fix it myself. I had to figure out it's, it has like a CAN bus. I-- You know some electronics,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1072.6,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1073.1,
+      "text": "know that"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1073.4,
+      "text": "Like from cars"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1075.7,
+      "text": "and some of the components, uh, you know everything has to be open in the middle and closed on the end. And s- uh, one of the inverters were switched to, to closed, but it should have been switched to open. It took a while to, to check everything and figure it out, and then I got the power back. Everything is dandy. But then they came to m- this morning, so should I fucking kill them or, or be angry at them, like tell them to fuck off? No, because they are humans. That's just, just it is what it is. I cannot murder them because they made a mistake and left me almost without power right? That would be"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1109.1,
+      "text": "Yeah. Yeah, and, um, these are pretty big mistakes, right? If AI would have made a much smaller mistake, we would still be just as angry"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1119.1,
+      "text": "Super pissed, yeah. Yeah. Yeah, I would"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1122.5,
+      "text": "Yeah。Yeah。"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1124.3,
+      "text": "what my biggest grief with AI, and actually you have a tool which I should start to use, which I think fixes this, is, uh, you know, we all have taste, right? In code. So for instance, I don't like early returns, whatever. And then you have it in your fucking agents.md or Claude MD, whatever you use. Don't use this thing ever. I caps five times repeat it. And then once in a while you just see that thing being used. I'm like, \"Why the fuck don't you understand? I don't want you to use this certain thing.\" But I think Archpex fixes this issue, right? Because I could just run some static code analysis"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1160.5,
+      "text": "Yes, uh, partly. So you can do a lot of things with Archspec. For example, uh, you can say that these files are part of this component, so these files are controllers, these files are, uh, models, these files are views, et cetera, et cetera. And then, uh, you can say that, uh, this component cannot call this other component, for example. Uh, or, uh, it cannot have, um, you know, the classes declared there, they cannot have, like, these, uh, um, these functions. Uh, for early returns, I don't think we, we do that actually. Um, but"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1195.4,
+      "text": "Ruboco"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1195.8,
+      "text": "is"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1196.1,
+      "text": "that, so it's easy to, to solve,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1197.8,
+      "text": "great"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1198.2,
+      "text": "solve it outside of AI. For some reason, any of the instructions for the model, it, it randomly ignores it, whatever you do, at least in my experience"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1208.7,
+      "text": "It seems to be a problem with Claude specifically, actually. So, um, who was it? Like, a friend of mine told me that he tried, uh, Codex and Claude, and he wanted to see how much like, uh, they use the skills in each, um, in each harness. And actually, Claude used the skill only 4% of the time, and instead Codex used it a lot more. And I think it's how they train these models. So if they train it in a way that, um, you know, they're rewarded if they use the skill, then they would actually use it, right? Uh, if they're rewarded because they do the job faster and with less code, then they would rather do that. So actually, um, at San Francisco Ruby Conference, I talked exactly about this, um, for Ruby LLMs in, in particular."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1258.5,
+      "text": "So what I've done is a loop where I fed, um, like an AI, like Claude Code, Codex, et cetera, um, a task where they had to build a chat UI with, uh, you know, caching and three different, uh, model providers and blah, blah, using Ruby LLM. And I thought like, \"Oh, I have a skill. I have like docs in Markdown. I have LLMs of TXT. How hard could it be?\" Terrible. It was, it was terrible. So they, um, these agents, they basically rewrote parts of Ruby LLM that already existed. They read a lot of the gem. They, um, they've done all kinds of shenanigans that actually made it worse than having no framework at all, right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1305.9,
+      "text": "And, uh, what I've done is to, uh, basically try to change things in docs, in, uh, skills, in the generators, uh, in the library itself, in the API, uh, in order for them to trust it enough. And I think that that's what is missing at the moment from the, from the frameworks in general. Like, just an evaluation loop where you test how your AI is doing, uh, on your own like libraries, let's say Rails, for example. And then you optimize like all the docs, all the skills, and sometimes also the library. Uh, and from, you know, writing 1,000 line of codes, it actually wrote only 200, which, uh... And then I inspected the code, and at the end of 28 loops like that, and it was like 200 runs, uh, with, you know, almost 200 tests, uh, per run that they had to pass, uh, it was able to write code that I was actually okay with."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1363.1,
+      "text": "So like nice classes, you know, actually using Ruby LLM agent, et cetera, et cetera, using the, the generators. And I think that's, uh, because they don't really trust things, and they are trying to optimize for just doing the job that you say to do, basically. Um, yeah, so we need to cater to LLMs these days, not so much, uh, towards people."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1387.0,
+      "text": "Yeah, true, true. Yeah, I d- I did-- don't experience this issue that much anymore. Maybe c- because I changed how I prompt, 'cause I used to have the same issue like, \"Hey, why are you doing this? Why are you... Why is this method here? You have the same shit in Rails. Why are you re-implementing something which is already there, right?\" But I don't see that that often now, but maybe I give better instructions. Maybe that's why it's actually pulling. For instance, when I do anything where I need a token, I explicitly tell the AI, \"Use the Rails built-in, uh...\" What is it? Has sec- No, they has secure token. That's the one which stores it, right? It's the generate token for"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1425.1,
+      "text": "Yes"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1425.5,
+      "text": "or whatever thing is. Uh, because b- if I don't-- Actually, I should explain it. The thing, if you don't tell it, it might just come up with his, with its own fucking implementation, which is why would you do that?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1438.5,
+      "text": "Yeah. At least it used to do it a year ago. I used I think we talked about this in a conference, uh, that it used some other hashing algorithm for, uh, for having like a UUID or some, or some other thing. And Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1453.0,
+      "text": "thing, you know, when you review some of your colleagues' code and they are implementing something which you know it or it's already implemented in Rails or, or whatever of your dependencies"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1462.3,
+      "text": "One, um, one hypothesis I have is that they know Rails really well, and they've been trained on a lot of also other Rails, um, code bases. But Ruby LM is relatively new, right? It's only, like, one and a half years old, so it doesn't have as much, like, training data on it, and therefore it wants to actually look it up. But this hypothesis is actually disproven a little bit by the fact that I tested it on, uh, LangChain and on AI SDK, which is way more popular 'cause they are in the popular languages. Oops. Uh, and they do worse. They do immensely worse, actually. Uh, it's funny 'cause"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1504.9,
+      "text": "I think, I think you used the wrong word. It's not popular, it's mainstream."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1507.9,
+      "text": "Mainstream. Sounds bad."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1511.2,
+      "text": "is popular,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1512.1,
+      "text": "We are the alternative."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1513.5,
+      "text": "not mainstream. Yeah, exactly. We are the alternative."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1516.6,
+      "text": "Yeah, punksters."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1519.3,
+      "text": "Yes."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1521.5,
+      "text": "it has a bit of punk culture, I think anyway. Um, so it is... It, it was crazy to me to see that, um, even in LangChain, it's, it used like 1,000 lines of code in order to make the same, um, application that I asked for. 1,000 lines of code, and it was actually, I, I think just a few more than using no framework at all in Ruby."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1545.3,
+      "text": "Wow."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1546.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1547.3,
+      "text": "Crazy. And what is your go-to model these days, by the"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1551.3,
+      "text": "Oh, Opus 55."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1552.8,
+      "text": "model? Opus 55."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1554.4,
+      "text": "Absolutely"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1555.7,
+      "text": "Did you try the Gemini"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1557.8,
+      "text": "I tried Gemini Neon actually, and, um, Tact, my new thing that I don't know if you've seen, uh, I can explain what it is."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1565.7,
+      "text": "it, but I didn't try it yet"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1567.7,
+      "text": "um, is it was actually built by Neon mostly. So Neon is pretty good, and it's pretty good at Go. The- that was all in Go. Um, I haven't used it directly so much to tell you exactly, like, how it feels and if it feels different, uh, because I'm on the sort of a basic plan. I think it's 100 bucks a year or so. Um, not the 200 Pro Max that I have for all of the other ones. Um, so yeah, we'll see. Maybe, maybe I'll get, uh, the, the bigger version. But so far I'm, I'm really okay with Opus 5.5, so I don't see why switch. I've seen David going crazy about Neon, so that's, that's interesting. I wanna try it a little bit more, but"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1611.0,
+      "text": "He was going crazy about Kimi K3 at some point."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1614.7,
+      "text": "Right"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1615.1,
+      "text": "I, I tried it at that particular time. I was like, \"Oh yeah, this shit might be really good.\" I had terrible experience with it, so I,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1621.9,
+      "text": "David is not always right."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1625.1,
+      "text": "Well, I think it should-- it's probably different, uh, folks, different strokes for one, and also different way of instructing it. Maybe it works for him, but it doesn't work for me because I, I have a different style of interacting with the LLM. Who knows? 'Cause I think that makes a difference as well."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1640.6,
+      "text": "I think it's also, uh, what is he excited about? Uh, so I believe that for Kimi K3 it was the speed, like tokens per second was extremely high. Um, and having that kind of speed, like can change the game for certain things. I think for Neon it was about fixing certain bugs in Omachi that were not easy to fix. I think that these were the two things that he got excited about. Um, I have to use it more in order to, to tell you, but I can tell you that Opus 5.5 has been an absolute game changer. Um, anything that came before it, it's just dwarfed by, by this model. Is"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1679.7,
+      "text": "I"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1680.0,
+      "text": "it..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1680.4,
+      "text": "experience with anything before. I just tried it for a little"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1683.7,
+      "text": "You I will hype it for you, no worries"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1687.5,
+      "text": "I, I agree with you because Opus 5.5 is the point when I was like, \"Yeah, now finally this is actually saving me time.\" Before that, I was not 100% sure it saves me time, 'cause there were times when it was saving time, but then there were a lot of times when it was sending me down the wrong rabbit hole, and"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1702.6,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1703.1,
+      "text": "time. So I was like, I don't know what the actual end result is, but with Opus 5.5, that's completely gone. I"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1709.3,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1709.8,
+      "text": "now I'm definitely saving time in the long run"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1714.3,
+      "text": "Yeah, same here. And if you see my GitHub contributions, you see like, you know, some green and, uh, before Opus 5.5 and then just, you know, bright green"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1725.1,
+      "text": "Right."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1726.5,
+      "text": "it's really, it really changed my game. Uh, I think it's because it's really good at instruction following, so you tell it something to do, and it actually does it almost to completion. Um, and it has been built also to orchestrate sub-agents really, really well. So it usually spawns like, you know, five, 10 sub-agents kind of automatically. You don't even have to ask. Um, I usually ask when, uh, when I want like, you know, m-multiple research, uh, researchers at the same time or whatever. It usually just comes up with that automatically. And, um, apparently they trained it to not be prompted directly by people, but be prompted by AI, which means that all these sub-agents that it spawns, they actually follow the instruction."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1772.7,
+      "text": "They actually finish the job. Um, which I think is really, really cool. And there's still like some little things that, um, would be nice to see. Sometimes it asks for permission a little bit too much. Uh, but I mean, compared to the amount of decisions it has done, right? I think it's actually kind of healthy that sometimes I make one decision myself, you know?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1795.6,
+      "text": "Yeah, yeah, true"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1797.3,
+      "text": "it's just, I think the new models will pro-probably find a better balance of which decisions need to be taken by a human and which things are trivial. Sometimes Opus 5.5 still gives me trivial decisions. Like, \"Oh, do you wanna really patch the security issue we were talking about for half an hour?\" \"Yes, what are you waiting for?\" I'm still waiting for it."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1818.7,
+      "text": "Uh,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1820.0,
+      "text": "And then sometimes, you know, it takes really good decisions by itself, right? So it's, uh, it still can be better, but it's, it's incredible. Um, w- I, I think actually coding is not solved, of course, and we shouldn't run away from it and blah, blah. But I, I think it, it's just changed the world completely now. Uh, when people were used to say it maybe like last year, uh, with Opus 4.5 or, uh, you know, something y- whatever, like GPT-5, it was not solved yet, but now I can really see it"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1860.5,
+      "text": "Yeah, but I think you'd be still need the human in the loop. I see some"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1863.9,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1864.1,
+      "text": "are experimenting with completely AI, like very little human interaction. Just like AI handles the ticket, it comes up with a, a solution, multiple agents, multiple models, get to a consensus and implementation, review, everything is done with AI. But I don't know, I don't know if we are still there. And al-"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1884.5,
+      "text": "Um"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1886.0,
+      "text": "effort for the AI to do than for doing it with human in the loop, does it really make sense?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1891.7,
+      "text": "I am kind of doing that. So I have built a little bit of a software factory, if you will, even though I heard it's canceled as a term. I don't know. Hey, Nate, if you're listening. Um, so I can tell you that a lot of things can be done without too much, um, um, input from a human being. And I think we still need the input from the human being because we have expectations, and we have, uh, you know, taste, and we wanna put things in the world that look like the way that we want to 'cause in the end there's gonna be our name on it, right? Even though it's co-authored by Opus 55, it doesn't really matter. Like, who's They're not gonna complain to the model. They can't,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 1937.0,
+      "text": "true"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1937.5,
+      "text": "The model is just a, it's just an entity. Um, so I think that's still really, really important. Um, but it, now we're operating at a level in which I feel like I am the CEO of a, a 100-person company, right? And I'm just like, you know, getting inputs and then just responding to that, and I think it's even better sometimes than working with humans even though I miss the human connection. But, um, because you get basically it's always polite. Uh, there's never like drama, and it's always real- uh, pretty good, uh, effort. You know, there's not so much like disparity between like team members and stuff like that. So it's, uh, it's quite cool. Um, but I also feel like I'm losing a little bit the, the connection to like the code and the, um, the, the struggle."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 1991.5,
+      "text": "Like, do you know what I mean? Like that, that kind of struggle of figuring out something and then coming up with a solution and then being like, \"Oh my God, I made it,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2002.1,
+      "text": "the end"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2002.7,
+      "text": "and this I made myself,\" it's not there. Now I make like entire products that are like huge and super impressive, and I'm and still I don't get the same, um, kind of like endorphins that I get from, you know, just make Ruby LM 1.0 from from scratch by myself, you know?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2023.9,
+      "text": "Yeah, I f- I feel the same. I feel the same with AI, and not even to, uh, not even on that level, on a lower level, because I don't have a ton of agents. But whenever I do something, and then it's like you don't really need to figure out how to do something. You just need to check a solution and, and say, \"Oh, is it good or not?\" But it's not you who goes from A to B. You're just checking if B... Yeah, B is actually, it's fine. It's good. But i- it's not the same amount of satisfaction when you, uh, as you say, the struggle. You've tried to figure something out. You try something, it doesn't work, and then you try something else. Oh, yeah, now it's, it's, it works. It's much better. But yeah, it's completely gone. I think, yeah, coding is nowhere near as much fun as it used to be for me, for sure"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2065.3,
+      "text": "Yeah, 'cause we're not coding anymore. We are creating. And I think that, uh, creation is still amazing, and I still enjoy it a lot. That's why I'm also, like, working 14 hours a day. But, um, yeah, I miss sometimes that part of coding where I really figure out the best possible implementation for something and, and then, um, I reread the code and I'm like, \"Yeah, that was cool. That was well done.\""
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2090.3,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2090.6,
+      "text": "Um, but I think, w- sorry?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2094.6,
+      "text": "or figuring out a bug, what's causing it, and going down the, the wrong rabbit hole a few times and then coming out at the end and say, \"Oh yeah, this is it. Now it's, now I get it.\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2103.9,
+      "text": "Yeah, for sure. Um, but I think we're also moving one level above where we can now scale our ambition so much more and we can have, like, incredible things that it could have taken us, like, 20 years to make, you know, in just a few months. And I've seen now, um, you know, I have a lot of projects going on in open source and even further, and I, I think it would have taken me, um, probably, yeah, 20 years to do them all, uh, if, if not more. And I've done them in the last few months. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2137.9,
+      "text": "that, that's for sure that's true. Yeah, I-I'm doing some things which I, I would have not ever even started. Like, yeah, I built a, an interception proxy, which is in penetration testing, you use an interception proxy to see all the requests, and then you can check the headers and everything,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2156.0,
+      "text": "Like Wireshark"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2158.0,
+      "text": "Uh, not Wireshark. Wireshark is different. Wireshark is monitoring your whole network, but an interception proxy, you can just say, \"I only want to monitor the request going to this particular host,\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2168.0,
+      "text": "Mm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2168.5,
+      "text": "you browse it, and then you can replay requests, and then you can, you can use a thing which is called an intruder, when it's like you are trying to brute force something or whatever. And, uh, I used a tool called Burp Suite for years for this. It's a Java application. I never liked the fucking interface. It was-- I loved the, uh, the, the actual tool, what it does, but the interface, I hated it all. And I had this idea for ages that I could build a much better thing and build like tools which already exist, open source tools, and just, uh, glue them together. For instance, like for brute forcing, we have FFUF, which is an amazing command line tool, and why would you, why would you rewrite something? You can just use that. And there are a bunch of things which you can just connect, and it does the same job, but it-- there was not a lot..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2216.3,
+      "text": "Uh, it wasn't glued before. And now with AI, it's like, yeah, I don't need to spend four fucking weeks on this thing, right? I need to spend four days maybe on it, or even less. And I just built a tool for myself, and I'm just polishing it. Probably I will open source it one day when it gets to a state where I'm like, I'm comfortable for other people to use it as well. But yeah, before AI, I don't think... Maybe I would have started if I had nothing to do for the next month or so, and I was always like, \"Yeah, I'm gonna pay for Burp. It doesn't make sense, right? F- even financially, it wouldn't make sense to spend that much time when I can just pay for something.\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2252.0,
+      "text": "Yeah. I think that completely changed the economics of, uh, how we do things now."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2257.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2257.7,
+      "text": "I mean, it wouldn't make any financial sense for me to do any of the things that I'm doing right now, um, except for the commercial software, right? But I'm able to do them because, uh, it doesn't take too long, and then people actually con- contribute a lot of patches. So through agents, I'm able to, like, review all these patches. I have, like, bots that go from, uh, that are, you know, running in Chatwithwork, and then they check these PRs. They check the issues. They put them into a maintainer board for me. You know, they do all of the things that I had to do manually, you know, as a maintainer, which is, like, a lot of work. Even just when you receive an issue, right? Uh, you need to check is the issue valid at all. Like, uh, maybe you need to ask, like, what version was it if they didn't put in there, whatever."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2305.5,
+      "text": "Or maybe it was a duplicate. How do you know it's a duplicate? Well, you do the actual search yourself, and then, uh, all these little things, they just add up, and, uh, you just don't have any time anymore. Uh, whereas now I just have a bot in Chatwithwork, which is called Maintainer Triage, and it goes through the issue, and it does a little recap 'cause now also the issues are, like, super long because of AI, and so I don't wanna read that whole thing. I just wanna read, like, a f- 50 words recap. So it does a recap. Uh, it asks questions in case they're missing information. It sets them as duplicate in case they are. It puts them into, um, a maintainer board for me where I have, like, uh, you know, all the things I need to sign off on one side, all the things I need to decide on another, all the things I need to do."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2351.8,
+      "text": "Uh, their move, for example, if I'm waiting for a, for a response, uh, or done, right? So, so I have all this, and then whenever I'm bored, I just go to sign off. I see all the PRs that are already done. They're, they're pretty good, uh, usually because there is CodeRabbit, there's Greptile, there is Chatwithwork d- doing all of these things. And, uh, they... I can just say, like, \"Okay, I like the final outcome of it.\" Let's say for Spotify, right? My Spotify client. I can see the screenshots. They look good. Yes. Uh, the... Maybe sometimes I even take a look at the code if it's Ruby. If it's Rust, sorry. And then I press merge, and that's it. Like, this is, this is now my maintainer job."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2397.4,
+      "text": "You know? It's so much easier. So I- it wouldn't have been possible to have, like, multiple, you know, famous open source projects going at the same time 'cause I get, like, 300, um, notifications a day in GitHub"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2411.8,
+      "text": "Wow,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2412.2,
+      "text": "is just too much. Like, it- literally insane. I, I used to have, like, uh, email notifications from it. Um, but as soon as Spotify sends App Fast, they became popular. It was just impossible. Like, I, I used to get, like, con- constantly pinged, uh, also on my watch, you know, all the time just, uh So I, I had to disable that. Um, so I think you can just scale your ambition in so many ways, right? Being a maintainer, you use, uh, AI in order to, like, figure out how to deal with all of this. Um, as a creator, you use AI in order to build more of it. And, and then you create systems that help you out with that, and I think we are in that stage now where a lot of people are talking about, um, software factories, for example."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2460.3,
+      "text": "Uh, and I think that's exactly the right way to go. Um, and in the end, I think that it will be very similar to the age in which, uh, you know, music- the music industry has changed completely where, uh, from, um, going from, uh, recording studios where you had to pay, like, 10,000 euros just to get in, and only the few selected ones, maybe they got, like, a salary from the label and blah, blah. Uh, so, you know, uh, if you speak to especially a lot of people that went through that era, uh, they can tell you, like, \"Oh, it was easier.\" Yeah, it was easier because you got in, right? But a lot of people didn't get in at all. Um, and now with anybody with a laptop can actually produce music, right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2508.2,
+      "text": "And so you have perhaps, like, a long tail of just ignored, people that get ignored because they don't get into the algorithm, they never posted, their music is not good enough, whatever. Um, but I think there's much more access to everybody to build whatever they want. Uh, and, uh, I, uh, I cherish that. I think that's pretty cool. I wanna see software that my mom makes."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2532.4,
+      "text": "Yeah. True, true. Now that you mentioned Chatfit Work, give me"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2537.2,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2537.8,
+      "text": "pitch"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2538.4,
+      "text": "Okay. So, uh, it is like GroqBot or Claude Duet or, um, what is it? OpenAI Dots, but completely running in Europe. And, uh, it's based on the fact that I believe, uh, decisions are the most important thing now that you can do with AI. So, um, what you can do with Chatwood Work is to basically go to the website, make any bots that you need in order to automate your life. Um, we have, uh, 1,900-plus integrations. They can be triggered by these integrations too, so unlike some of my competitors, they don't just work, uh, on a timer basis. Um, and, um, once, for example, you receive a new Gmail, uh, you can have an inbox triage bot that will, you know, triage this, uh, specific email And so you will be able to see only the emails that you want."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2592.7,
+      "text": "Or I have a bot that, uh, is searching for DDR5 on eBay 'cause it's,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2600.4,
+      "text": "Why do"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2600.7,
+      "text": "'cause it's really expensive. And that has helped a lot. Um, I have a bot that is the maintainer triage that, as I said, you know, gets triggered every single time there is a new issue or a new comment even, um, and then can do all the things that I mentioned. I have another one, uh, called Issue Fixer, which I only use for my, uh, private projects. You'll not see it in, in the public projects yet. Um, w- that I can actually use my Claude, uh, inside my computer to fix the issue. So it will basically, uh, get triggered by a new issue, and then, uh, it will spawn a Claude in my computer through... You know, there's ChatweWork Desktop, so it can do it through that. Uh, and that Claude in my computer, which will run in a sandbox, you know, with, uh, MXC by Microsoft, so it's Bubblewrap on Linux, and Seatbelt on Mac, and whatever else in, uh, Windows."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2655.4,
+      "text": "And, uh, it will try to fix the PR just like I would, and then put a PR... It'll try to fix the issue, so it will put a PR on the, uh, on the repo, and, um, I will just be able to, to see it, uh, and Code Rabbits will comment on it, and so there's... That part of the software factory for me is, is partly managed by, by ChatweWork. But you can do all kinds of things. It doesn't have to be only for coding. It could be like, uh, every time there is a new lead in HubSpot, do something, right? And you can just say things, uh, in natural language. So you can just go there and you ask like, \"Can you do this for me?\" And it will just, like, make a bot, and then you click a button and it's there, and I think that's, that's pretty cool."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2700.5,
+      "text": "And that's how... It's kind of like scaling my vision of Ruby LLM to, like, people that don't code, right? So you could do all these things with Ruby LLM. Uh, we have MCP support, uh, so you can have almost all the integrations. I have a little bit more that are handmade. Um, and, um, you can have MCP events. We support that. There is... All that is possible. But what about other people, you know? It's not just Ruby developers that, uh, may use that."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2732.2,
+      "text": "and with RubyLM, you would still need to build some sort of a application which runs somewhere to handle all this twenty-four seven, right? It's--"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2739.6,
+      "text": "Ja."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2740.2,
+      "text": "It has to run somewhere"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2741.8,
+      "text": "Ja, absolutely."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2743.9,
+      "text": "Nice. Sounds like an interesting project."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2746.4,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2747.1,
+      "text": "off"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2748.1,
+      "text": "It's kinda taking off. Um, I am so surprised, like, somehow it got shared in some Telegram groups, and it's now, uh, I think in the last, uh, week we had, like, more than 1,000 subscriptions,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2762.1,
+      "text": "Nice"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2762.7,
+      "text": "really cool. Uh, it has caused a couple headaches, uh, but they're resolved. And,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2769.2,
+      "text": "problems to have, right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2770.5,
+      "text": "yeah, these are, these are luxury problems to have. Uh, but it's also made my code more secure. It has made, uh, you know, the... I'm working on the onboarding, so there... It's gonna be much, much better also because I get much more people actually using it. And just by... I don't, I don't even need to look at their chats. I can't also. They're, like, protected by Console 184 or something, by, by 37signals, so they're all encrypted. Uh, and there's a, a trace of, uh, if I have to look at them, there is a trace of that. Um, so I just use the, uh, signals like, \"Hey, you made a bot or not,\" right? And it was this specific recipe that I already made, or maybe it was your own, uh, or you asked something, or something like that."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2815.9,
+      "text": "And that is already, like, quite a big boost. Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2820.7,
+      "text": "Interesting."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2821.8,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2823.2,
+      "text": "I should give it a try at some point. I'm"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2825.4,
+      "text": "Yeah, please do."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2826.9,
+      "text": "Next year, next year I'm gonna do it. I don't wanna take on anything else for the rest of the year. It's just too much crap already. I can't wait"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2835.9,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2840.9,
+      "text": "Yeah. And what do you think about the future of Ruby in this new age of not necessarily have to read code and write code? Because I think that's where Ruby really excelled. It was a joy to read, and it made it a joy to write as well."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2856.8,
+      "text": "Yeah, that's a very interesting question. I think that, um, there is still a future for Ruby, but it may, it may be, um, look a little bit different. So we may actually start to use Spinel quite a bit more, because what I'm seeing in the world is that developers now think that anything is possible, therefore, uh, which is true by the way. Uh, therefore they try to go to the languages that perhaps they were harder to program in, but they give you the maximum amount of features or speed, right? And what is the intersection of all of that? Well, it's Rust. So I think that's why Rust has been picking up like crazy."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2902.2,
+      "text": "Um, Go has also been, uh, going up it seems like, and well, uh, you know, you've seen all these, uh, uh, rewrites of whatever in Rust, and I'm also, uh, guilty of that with a few projects uh, with a Spotify client called SpotifyFast, and a WhatsApp client called ZapFast. Um, and also a, um, Line 6 Helix, uh, which is a pedal for my, uh, for my guitars, and, uh, SonoLab Stone Station Pro, uh, client which I almost never promoted. It's called Tone Push. Uh, it's also in Rust, and, uh, yeah, I made it basically reverse engineer the USB protocol of the, of the application on Mac 'cause I wanted to use it on Linux, and there was nothing."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2953.9,
+      "text": "And yeah, now I have this thing, and it's pretty cool. Um, I'm gonna try to promote it a little bit more 'cause there is a website with it, and, uh, to share the, your tones and stuff. Anyway, so, um, a lot of people are rewriting things on Rust. They're rewriting things on Rust because it's fast, and it's memory safe. I think that if we can make, uh, Ruby be fast, a lot of people will continue to use it. I don't know if it's, if it's going to convert people anymore, uh, but at least the people that we have we'll not lose. It's like Minoxidil for for Ruby"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2991.3,
+      "text": "thing. So all the projects you mentioned, none of them were web applications."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 2997.6,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 2998.5,
+      "text": "So even before, for something like that, I would have not cho- I love Ruby, but for systems programming, for, like, an actual, uh, system application, that would have been not my choice, to be honest. So I think in that sense, y- Rust would make sense, definitely."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3018.1,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3018.7,
+      "text": "I think for web, so this is, this is not my thought. I-- This is, I think I saw this from Shevroche first, uh, but other people are also talking about this. The, one of the issue with Rust for a web application is, you know, if you just do something small, you need to fucking recompile, right? And that takes time. So yeah, of course, the end project will be super fast. You don't need mu- that much resources, but the development time is still not fast. It might be fast because not, you are not the one who doing it, but the agents needs to do a lot of back and forth still, which could be prevented by using, uh, an interpreted language instead of a compiled one"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3055.1,
+      "text": "Absolutely. Totally agree. Uh, in fact, I don't think anybody should move away from Ruby to Rust, especially in the first, you know, few years of your company. Uh, I tested Chat with Work on my current, uh, VPS, which I think it has, like, eight gigabytes of RAM, and it can hold 100 conversations at the same time with all these tools and code generation and blah, blah, blah. And it, you know, it's a fairly complicated application actually. Uh, tons of classes. Uh, you know, it uses Authwire, so it's Action Cable all the time for any kind of thing, the sidebar, this and that, that little thing that needs to blink, whatever. You, you name it. Uh, 100 conversations, and even though now I have, like, I don't know, 2,300 users or something, um, obviously there's n- not 100 at the same time most of the time."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3105.3,
+      "text": "You know? I think the highest I've seen is, like, 10. So I'm using this, this machine, which is, like, pretty cheap on Hetzner at 10%, and why should I rewrite it in Rust? It doesn't make any sense for me. It's another thing when, you know, 37Signal does it 'cause they have, like, millions of customers, then of course rewrite it in Rust. You'll probably be able to save some money. Uh, but even in that case, like, you need to do probably a good cost-benefit analysis of, like, does it make sense to... I, I'm sure they've done it, but, you know, you know, it doesn't make sense to, um, I don't know, sell half of our machines, uh, or spend, like, whatever amount of time, of developer time to rewrite it in Rust, right?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3154.3,
+      "text": "True."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3155.0,
+      "text": "And yeah, I don't know"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3157.5,
+      "text": "Don't think they're gonna rewrite base camp in Rust, but who knows? Who knows what the future holds? 'Cause what they rewrote is actually something which maybe you should have not even started to do in Ruby from the beginning, is the, hey, email, uh, thing. Which is an SMTP server basically, I think, or something like that. Which is like, yeah, maybe Ruby is not the best language for that, to"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3176.9,
+      "text": "Mhm. Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3178.1,
+      "text": "So I, that, that makes sense that they rewrote that in Rust"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3181.2,
+      "text": "Yeah, I think so. Um, I think it's also interesting that, uh, Spotify, uh, sorry, uh, Shopify, uh, as we wrote their, uh, storefront in Rust, and I expected like a gain of like 10X in terms of performance, but it was only 2X And I would, um, I would say that not only I'm disappointed, I'm thinking about all the compile time that Rust takes. Um, it doesn't make for a good developer experience, as you said. Uh, and that's one of the reasons why I built Tact, this, uh, job scheduler for agents. Because right now, like, most of the time that I'm doing things in Rust for these desktop applications, it's spent compiling them."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3230.4,
+      "text": "Compiling them, then testing. You know, the agents have to do all the CIs all the time, right? Every single time they make, like, a big change, and there's quite a lot going on with, like, a lot of agents. So it, it kind of, first of all, it overwhelms your machine really, really easily. Um, s- uh, space, uh, uh, disk space is a problem, so I'm using Mr. Boxington by jdx. Uh, it's integrated into this, into Tact. Um, I'm, uh, also using Docker containers in order to make sure that it doesn't blow up your memory and it's really contained. Uh, I'm using systemd slices in case you're using it only locally, also to contain your memory and CPU. Uh, without it, I was just h- having a machine that was completely unusable 'cause it was, uh, taking all of the RAM if possible, and then, um, it would also get..."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3281.8,
+      "text": "All these jobs would get killed, and then they would have to start again. Um, and this is, by the way, is, it can be true also with Ruby and, uh, taking a lot of RAM. But, uh, we don't have to compile Ruby. We just have to run the tests, and,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3294.5,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3295.5,
+      "text": "Rust all the time takes a real long time"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3298.5,
+      "text": "Yeah. And have you actually experimented with spinner yet?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3303.2,
+      "text": "I tried it for a second, and then I realized that I needed to have all of my dependencies, um, actually in Spinel as well and their pa- in its package manager. So I kind of abandoned it a little bit. Uh, but, um, if people wanna try it on Arch, I actually maintain the package for it on AUR. Uh, it's Spinel Git. Um, but I'm excited to see that, uh, Andy, um, um, one of our friends on Twitter, uh, basically has tried, uh, Ruby LLM with Flux Spinel, which is basically Spinel plus a Ruby interpreter whenever we need, like, meta programming. Uh, and it, it actually worked. Ruby LLM actually worked. So I'm excited to see more of that and to see our applications actually running in Spinel."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3354.5,
+      "text": "'Cause if we get performance for free, I mean, who want to doesn't wanna have that?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3360.2,
+      "text": "Yeah, I, I, I, I experimented with Spinner. I, I did, uh, some stuff with Roundhouse and Spinner. So it first it, uh, it transpires all the stuff which is not, uh, compilable, and then Spinner can compile. It still can't compile anything, but it actually, I think that idea is pretty good because you still have the development, the good developer experience, so it's, you can tweak things without recompiling, and then when you want to actually ship it and save resources on the server, you just compile it. You don't need to compile on deployment, and it's just amazing."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3392.6,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3393.1,
+      "text": "So I think that idea, I, I really like the idea. I don't know the feasibility, but it moved. When it had traction, it moved really fast, and even since then it moved so much. 'Cause I just, yeah, I didn't do much stuff with it, but I tried it last week again, and I remember one of the things were missing before was the, um, the support for anything email related. So all the Ruby SMTP and whatever, the things were not, uh, available in, uh, Roundhouse, but now it is. Now if you have emails in your application, it's perfectly fine. I still have some stuff which I need for the app I want to compile. But then again, so what I wanted to compile is I have a Campfire, but it's a customized Campfire. Because the stock Campfire can be..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3439.2,
+      "text": "Actually, that's one of the test projects, uh, Roundhouse uses. But mine, because it uses PostgreSQL, it uses a bunch of other things, it has, uh, features which the, the, the sta- stock one doesn't have. I c- still can't compile it with, uh, with, uh, Roundhouse and Spinner. But then I looked at the resources used by that Campfire on the server, and it's ridiculously low. It's, I'm like, \"Why do I even bother making this more performant when the Ruby one is actually fine,\" right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3470.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3470.8,
+      "text": "Maybe if I would be on that scale, it would make, it would be a different story on Shopify scale. But for my scale, it's like, yeah, actually Ruby is still perfectly fine. Ruby 4 is just so much better than Ruby 3. It's unbelievable, the performance gains and improvements. It's insane."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3488.8,
+      "text": "Yeah, Ruby got that bad, uh, reputation in the past, but actually it's, uh, better than Python. It's faster than Python. Uh, and"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3497.3,
+      "text": "is, I think it's, it's really fast now."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3499.3,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3499.8,
+      "text": "uh, l- memory usage is also significantly down. I remember when you had, you needed at least 600 megabyte of RAM to start a fucking Rails process. Now it's like 200. That's one third. It's really good. I think it's a m- massive improvement,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3516.4,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3516.9,
+      "text": "now when RAM is very expensive, thanks"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3519.2,
+      "text": "Yeah, absolutely. Um, I think it, we may actually have a problem in the Ruby world now that we may not have had in, uh, the entire time of, of Ruby being alive, which is, um, big corporates pushing, uh, specific technologies that we don't use as, you know, entrepreneurs. It Like, right now, Shopify rewriting the storefront and, uh, you know, uh, David rewriting, like, the 37signals re-rewriting Hey may seem like, you know, we should do the same. Uh, may look to our, you know, our fellow developers that, \"Hey, maybe we should actually, like, look at Rust, and maybe we should actually, you know, not write things in Ruby at all.\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3565.3,
+      "text": "And I would say that that's not the case. Like, they have completely different problems. This is, by the way, a problem that I've seen all the time in other communities. Like, as I said, uh, I wasn't in the Ruby community, uh, until 2024, 2025, I would say, um, because I was in Python for most of the time. I basically, uh, I, uh, used Ruby the first time in 2009 for my project at university, uh, 'cause they asked me to use PHP, and I saw Ruby, and I was like, \"This is so much better.\" I fell in love with it, so I convinced everybody in my team to do it in Ruby. Uh, and then after that, I could, I couldn't use Ruby in AI, right? So I used Python. Uh, and, um, the community is a lot closer to what It, it has a lot more problems of that kind that I just explained."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3618.5,
+      "text": "So, you know, the big, uh, corporations like Google, they would say like, \"Oh, you should use this and that,\" uh, and then the community will kind of just adopt those. But Google is Google. You're not Google. I'm not Google. Uh, I'm not 37signals. I'm not, uh, Shopify. I have different problems. Like, my problems are usually, like, how do I get the onboarding to be better? How to get the product to be better? How to get more conversion? Like, all of these other basic stuff to then get me, hopefully, at some point, uh, to that level. And then when I'll get to that level, then we can talk about, you know, rewriting things in Rust and using Spinel and all of that. But we don't need it."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3658.3,
+      "text": "Yeah. I"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3658.9,
+      "text": "We don't need it"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3659.7,
+      "text": "thing about React. Like, you are not Facebook, you don't have the same problems, so maybe you didn't need the same solution to your non-existing problems. Maybe you are better, you are fine with server-generated pages because React doesn't make sense for your use case. And the same with Angular, like, hey, you are not Google, because the l- the load they have, nobody has that load, so"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3681.3,
+      "text": "Mm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3681.9,
+      "text": "on"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3682.7,
+      "text": "Uh, uh, there's, there's maybe, like, something that these kind of frameworks, uh, bring, which is, like, that quick interactivity that, um, we didn't have, I've been told, in the Ruby community for a while. Um, and I think that Hotwire's perfectly fine. Um, but it is, um, a little tricky sometimes to get that level of interactivity because of the model that it has. Uh, having, I think, components, uh, and kind of abstracting things in the way that React does, uh, makes sense. I'm just not a big fan of, like b- I'm not a big fan of React. But, uh, basically when you want to do, like, optimistic updates, right? The fact that you have, like, something in the client is really important because let's say I want to, you know, uh, this is actually what I do in Shots With Work."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3735.3,
+      "text": "If you type something in the composer, uh, then it will show up as a message and slightly darker, right? Like, slightly more gray 'cause so you know that it's actually sending it and it's not there. But I had to re-implement, like, how to present it in, uh, you know, JavaScript, uh, in order to make it show up there, and that's what I think the model of React and, um, uh, and Angular is better at because you just represent it once instead, in Hotwire, you have to represent it twice. But then for the rest, you just don't have to think about, you know, all, about making all of that, uh, which is usually more lines of code for every single component and blah, blah, blah, blah, blah."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3780.8,
+      "text": "So you just do it selectively. So if anything would be cool, if somebody's, uh, more in the front and side, if we could have something to bridge the gap"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3792.7,
+      "text": "Yeah,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3793.1,
+      "text": "still use Hotwire"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3794.5,
+      "text": "True. But I saw a lot of applications when they used React, and it didn't make any sense. Zero reactivity, but they still use React and Angular as well. I, I, I worked on a contract, uh, maybe two years ago or whatever, when it was an internal application. Nobody uses outside of the company, hosted on internal network, zero need for reactivity, and it used an Angular front end. The only reason for that was that the person who did it saw Angular, the new version of Angular wh- when, what came out at that time, and he, they were doing this application. He wanted to experiment with it. They were like, \"Oh yeah, this is good. This is a good project. Now I can play with it.\" And even at the end, even he said that, \"Hey, this was actually a bad decision, a bad choice for the job.\" But, uh, and it made zero sense."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3840.2,
+      "text": "You don't need a fucking SPA for that project. It was just very simple CRUD, a super simple CRUD application."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3847.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3847.4,
+      "text": "would you use Angular? It didn't make sense at all."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3851.3,
+      "text": "You know, if anything, I think that, uh, uh, when things like that happen, the, uh, market adjusts itself, right? So the person that then chose the wrong technology most likely is going to, uh, you know, regret it in the future in some kind, right? Um, I even did a mistake in the past in my previous company. I started everything with, uh, microservices, right? And it didn't make any sense. Uh, but I was, you know, using microservices because I was in a big company, uh, and we've been like, that, that kind of idea that microservices were better, it was like shoved into our minds. Uh, and I thought like, \"Oh, it could be like better modularized,\" blah, blah, blah. All this bullshit, because in the end, microservices were made in order to split up the work amongst different teams."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3903.8,
+      "text": "And like in a team of one person, it doesn't make any sense to have microservices. I think the company is still paying the price up until today. And, um, so I think we just need to use our brains really and,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3917.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3917.7,
+      "text": "out things or, you know, ask your agents and at least..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3922.6,
+      "text": "it completely changed."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3924.2,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3924.7,
+      "text": "it's like, \"Oh yeah, you did this with Angular and this shit. No worry, it's fine. Let's rewrite it.\" And you rewrite it in a day or two. It's just insane, right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3933.0,
+      "text": "It is quite insane. Um, I don't think it will be still a day or two. I think it will still take some time, um, at least to polish it up and make sure there are no bugs. But yeah, it's pretty fast. Um, what I think it's, um, important, I- is to just have the mindset of asking these questions to the agents. 'Cause I see that, um, a lot of people just say, \"Hey, build this,\" right? Which is totally fine. I do that too. But then, um, then go and, and figure out what was the best way of actually doing it. 'Cause the agent will pick, uh, the most common way of doing things,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3968.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3969.6,
+      "text": "the best way. Um, and, uh, is-- maybe it's not really true that it's the most common way, but it, it may not pick the best way, uh, at all times"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3980.2,
+      "text": "something based on your interactions with the model."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3984.4,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3985.5,
+      "text": "and"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3985.8,
+      "text": "Yeah, if it has memory?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3986.8,
+      "text": "best exactly, yeah, because it might be like, \"Oh, yeah, you are always using Ruby,\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 3991.3,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 3992.1,
+      "text": "let's, \"You wanna build a desktop application? Oh, you can do it with Ruby.\" I'm like, \"Maybe that's not the best choice.\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4000.3,
+      "text": "Yeah. I- I'm pretty sure that that specific, uh, thing would not happen, but I, I see that, uh, for other things it could. Um, but it's a crazy time in which we can learn so many things and we can build so many things, and it's so exciting to do all of that. Um, but it's also a little bit scary, um, in- to think about where is the moat these days. And I don't think it's, um I don't think it's in features or in, you know, what, the code itself necessarily. Uh, I think the moat is in other things like reach or, uh, data that other people cannot have, network effects, you know"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4047.8,
+      "text": "I don't know. I think a lot of people say, \"Oh, yeah, SaaS is dead. Software as a service is dead.\" But I think that's not true. I think, you know what might be dead? The single-use things."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4058.1,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4058.9,
+      "text": "Because for instance, this inters- this interception proxy I built for myself, it's-- the other reason I, I'm, I love it because it's built for me. It does ex-these exactly the same way as I want to. Maybe I make it open source. Maybe nobody else gonna use it because they have a different workflow. They want something different, but they can do their own. It's, it's super easy. But, uh, I think if something is still, uh, used by multiple people, so it has to be hosted somewhere, a lot of companies, they don't wanna handle hosting. It... For ins- you had the same thing in the past. You had GitLab instead of GitHub. Not a lot of companies were willing to host GitLab because they were like, \"Hey, the DevOps team don't want to have any other issues. We have enough issues with hosting our own production shit. We don't want any extra burden. We are paying on Sentry.\" You can self-host Sentry, but a lot of companies rather pay for Sentry or whatever else they use because it's, they don't wanna, they don't want the hassle."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4110.7,
+      "text": "Also, customer support. If you have issues, it might be just easier to reach out to someone and let them to figure it out than have you, have somebody from your team, even if it's an agent or even if it's, even if people can do a lot more these days. I think for companies to make money, it still makes more sense to outsource as much as they can and just focus on their own business, I think."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4134.6,
+      "text": "Absolutely."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4135.2,
+      "text": "is still there."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4136.9,
+      "text": "Well"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4137.2,
+      "text": "single person, not for stuff, things which will be used by a single person."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4142.7,
+      "text": "Угу"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4142.9,
+      "text": "if I want my own Spotify client because I don't like any on the market, I can just write it easily for myself, right? But if it's something which would be used by you or me, then I can build something, but then you might say, \"Actually, this is not good. I don't wanna use it.\" Then what am I gonna do? So we need to find consensus, right? And that's why it's just easier to choose something off the shelf where we both make some, uh, sacrifices, and we say, \"Yeah, let's choose this.\""
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4168.0,
+      "text": "Interesting. So it's a team, team-based solutions they have more"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4172.3,
+      "text": "In my opinion, I might be wrong, but that's what I think. If it's something which targets an individual,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4177.9,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4178.4,
+      "text": "then it's just so easy to create your own these days for anything. But if it's something which will be used by a team, then I think it's still easier to go for a third-party provider"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4194.4,
+      "text": "Interesting. Yeah, I can see that. Um, I need to qualify that I don't believe that SaaS is dead, uh, either. So I think that what is harder is to make your project be successful because before, you know, just the fact that you were working on it, it was a moat against other people. Like, I remember, like, trying to get money for, trying to get funding for my previous company and, uh, you know, they would ask like, \"Yeah, but why you guys?\" Uh, or like, uh, \"Why, why this doesn't exist already?\" It's like, \"Yeah, nobody has made it.\" It's as simple as that. Now that nobody has made it, it's kind of dead. I think that's what's really dead, right? 'Cause anybody could have make it tomorrow. But the other thing is that they don't have your taste, they don't have your skills. Uh, they may not do it in time."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4241.0,
+      "text": "They may not actually do it at all. Um, so there's still definitely, like, just do- doing things is, it- it's still important. Uh, the problem is when people realize, uh, that that thing that you made is valuable, then they will try to copy it, and they can copy it really, really quickly. That's the problem that we're having right now. Like, copying is really quickly. So, like, having, like, a special design and, you know, um, really good user experience, it doesn't, it's not enough anymore, uh, because you can point an agent to it and you can say, \"Hey, go make screenshots of that,\" and, uh, say how they, see how they do things. They, y- they can use browsers right now. They can do all these things, uh, use your computer."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4286.7,
+      "text": "So they can figure it out, and they can copy it. But if you're making something new, that's still just as hard, I think. Uh, and so I think it, the advice that I would give, uh, founders is to try to get into Um, software that gives you a data advantage or a network effects advantage or anything like that. Uh, where for example, uh, with my DJ software, which is this one, Solco, um, I have like a Solco vault it's called. Uh, so basically Solco is a, is a DJ software which has a lot of AIs that run in your computer and tag your music in various different ways, and then you can find it using like, uh, smart search. Uh, and then you can, uh, have like smart playlists based on that, so that the playlists will update themselves."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4336.4,
+      "text": "They're just like basically strings. And there's also an assistant, um, that you can ask questions to, uh, and you can ask, uh, to create a lot of playlists, for example, for your nights that you have to play at. Um, and it will use that smart search, uh, functionality. Now, uh, this is all well and dandy, but then, um, you know, any- anyone with a decent enough, uh, experience with AI could, you know, tag a lot of songs, make good models, and make j- you know, a similar software, especially once it's out there, and, you know, people can already try the beta right now. Um, so they can do screenshots of it, and so they can figure out the user experience and all of that. Um, but the, the difference is that, um, I make a acoustic ID, an, an acoustic fing- fingerprint of the song that, um, I then store on my servers with the tags already, like pre-made and, um, uh, or like figured out from your computer."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4398.4,
+      "text": "And since the tags can be changed, if you change the tags and you say, \"No, actually that was not energy 60%, this was like really high energy stuff,\" uh, then I'm able to store these things. So, uh, the, the tagging and the models will get better over time. It's still not as easy and you still need to have reach and a lot of people, uh, but I think that, I mean, that kind of mindset, um, it's gonna yield better results. Or maybe getting into hardware. I don't know."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4431.2,
+      "text": "Yeah. You know, I think also eating your own dog food is more important now"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4435.3,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4436.0,
+      "text": "can copy you, but if they don't love the project as much as you love because you, you use it a lot, then they will always just copy you. So you will always one step ahead of the competition. And that's also I think what helps to finish projects because if you want to use something, you're gonna finish that shit because it need-- you need it, right? Maybe it's not gonna be super polished, but you're gonna get to a usable state for sure because you want to use it, and then you iterate on it, and then maybe someone else wants to use the same thing. But"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4468.8,
+      "text": "absolut."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4469.6,
+      "text": "for sure to get onto the market now than it used to be. But it's also easier at the same"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4476.1,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4476.8,
+      "text": "'cause now you can have... Like everybody hates to do sales and marketing, and you can automate that with AI. Or even if you don't really wanna automate it, uh, AI augmentation can help a lot, so you can do a lot more than what you were able to do in the past."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4491.4,
+      "text": "Absolutely. I've done so much SEO. I never done SEO in the past. I've done so much SEO that actually I think this is why, uh, Chatwood Work is now kind of getting up the, uh, from the ground. Uh, it And I wouldn't have done like thousands of pages of like integration with X, and then like a specialized page with specific things about that integration. I have 1,920 integrations. I'm not gonna write 1,920 pages, right? Actually, probably more than that. Um, and then the comparison pages with ChatGPT Dots and Claude Duet and, uh, Glean and blah, blah, blah. Impossible. Completely impossible. Uh, and then all the designs, you know?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4537.9,
+      "text": "It's possible but expensive. You need to hire a"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4539.9,
+      "text": "Yeah. Yeah, yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4542.1,
+      "text": "Now it's easy."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4543.2,
+      "text": "Yeah, exactly. Exactly."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4545.3,
+      "text": "Yeah. Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4547.1,
+      "text": "and even, uh, having like, um, recommendations for content or how the X algorithm works or whatever you need, like you just have so much knowledge at your fingertips. The only issue is that everybody has that, has access to that. Um, but yeah, uh, there is still the problem that maybe not everybody wants to do what you're trying to do, and your taste is different, and you may do it, uh, you know, with good, uh, other modes that are not maybe like so easy to replicate it with AI"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4582.9,
+      "text": "And I think even though everybody has access to the same knowledge and power, not everybody knows how to use it."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4590.2,
+      "text": "Hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4591.3,
+      "text": "I kinda joked about this, uh, hey Claude, find vulnerabilities in this app thing, but actually this is recommended by Nate, that this is how you sh- how you handle security. Just have Claude run and just have this one sentence prompt. I'm like, man, I do security stuff. If you think that's gonna solve your security problems, pfft, I have bad news for you You still need to be able... That will find issues for sure, low-hanging fruits. Same shit like Break Map. Some people used to say, \"Oh, if you just run Break Map and then you don't need anything else, s- your security, your ASIP is secure,\" which is absolutely not true. It catches all the low-hanging fruits, and it's amazing for that. You should definitely use it. And actually, this prompt, you should use it, but that's not enough, um, because I, uh, that's not gonna find everything."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4638.4,
+      "text": "It's f- it, that's a joke. So even though everybody has access to the same things, not everybody knows how to use it"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4645.9,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4646.3,
+      "text": "you might know how to use it and get out the most of it"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4649.8,
+      "text": "Yeah. Yeah. I've seen also, uh, you know, code that, um, just doesn't make any sense, architectures that don't make any sense. Even when, you know, uh, with Opus 5.5 has been different, but, um, prior to that it was, uh, yeah, they w- if you didn't instruct the LLM in a specific way, it would just produce like what we used to call slop."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4671.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4672.5,
+      "text": "I think that that problem will get solved in terms of the code quality, um, or at least ameliorated. But I do think that you're absolutely right. Uh, it's just a multiplier of what you put in."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4686.6,
+      "text": "Can do. Yeah."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4687.5,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4688.7,
+      "text": "The code quality is an inst- interesting thing anyways, because code quality used to be important because humans read the code and humans maintain the code. So now if you don't need to maintain it, does it matter as much?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4701.3,
+      "text": "Mm. I think it still does, but not to the extent that we cared about in the past. Um, so let's say, uh, my obsession with naming things maybe is not so important anymore, right? If it's not a public API, I have to say."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4719.4,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4719.7,
+      "text": "Um, but, um, you know, cor- correctly, let's say, uh, don't repeat yourself principles, I think they're actually still very, very important. I don't believe that, um, uh, you know, you can just... You, you should be able to repeat your code over and over in your applications is a good thing just because AI can deal with it. I think that's wrong. I think, uh, don't rep- don't repeat yourself principle, for example, as many of these principles, um, they, uh, they help a lot with just coding in general, coding as a craft. And for example, that one, uh, is specifically, um, you know, it attacks the problem of what if you change that thing, you need to change it in 500 different places, and you may forget about that one, a, a specific one."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4776.7,
+      "text": "Uh, you may, uh, not actually implement things correctly in one of them. Uh, sure, you can do a specialized implementation in a couple of them, but you could have had an if statement, you could have had a parameter. Like, it's, uh... What if the LLM cannot find it? Maybe it has renamed it in a different way once, and then it cannot find it anymore. And now you have this code which you cannot match by pattern matching, you know, and you cannot match with, with said or anything. And now what? Like, now you have a bug somewhere and you don't even know about. So I think, um, a lot of these principle, we'll probably rediscover them again, uh, and make sure that LLMs will actually follow them. 'Cause in the end, look, LLMs are machines, sure, but they're trained on us."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4827.3,
+      "text": "And so if things work on us, they'll, they're gonna work on LLMs. There are certain things that they work only on LLMs, like reading a bunch of like numbers from a vector, uh, you know, and, and figure out, \"Oh, this is an embedding, uh, that me- that, that means this.\" I'm like, \"What?\" And I, I'm not gonna be able to do that. For me it's,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4847.0,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4848.3,
+      "text": "8.9, minus 4, whatever. It doesn't make any sense. Uh, but all the things that work for us, they should mostly work for LLMs. So these principles are gonna be in vogue still."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4864.3,
+      "text": "Yeah, true. But yeah, like obsessing about naming is like doesn't matter anymore. Just ma- be consistent. But the rest, I don't think it matters that much anymore, to be honest. Or like fat models, skinny controllers. Does it matter that much anymore"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4881.7,
+      "text": "Mm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4881.9,
+      "text": "I don't really need to look at the code that much and it's not me who, um, who's going to maintain it? I don't know if th- if that's the answer. I'm just... That's just, uh, something to maybe think about, and I think this will probably go... Or if you wanna be fast, then you probably will let these things go because you are not dealing with the code anymore. It's not like you have to understand it. And maybe"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4906.0,
+      "text": "Yeah, it may not be everything actually that's, uh, that important. Maybe not everything will be that important."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4912.4,
+      "text": "Yeah, of course,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4913.2,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4914.0,
+      "text": "Even"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4914.3,
+      "text": "Try, I think yes"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4915.5,
+      "text": "we, we, we AI, it's like if, if I have to change it at 10 different spots, what do I care? I'm not gonna change it. It's gonna be AI. It's super quick, right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4925.0,
+      "text": "Yeah, but maybe messes up sometimes, right?"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4927.3,
+      "text": "Yeah, exactly. But if misses one point, yeah, of course it makes sense. Uh, but"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4932.2,
+      "text": "But"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4932.6,
+      "text": "yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4933.2,
+      "text": "yeah, you're right, like, uh, dependency inversion and yeah, the solid principles. I don't know. I'll think about this. This is actually quite interesting"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4942.4,
+      "text": "Yeah, I think it's gonna be less... Some of them will be less important, but we will see. That's the pity. Who, who knows"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4949.8,
+      "text": "Mm-hmm."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4950.2,
+      "text": "future holds?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4951.9,
+      "text": "Yeah, that's true. That's true. It's a wild time"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4955.3,
+      "text": "I remember talking to people in Texas at Rails World who I talked to in Amsterdam the year before, and how much things have changed. Unbelievable."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4970.0,
+      "text": "Ja."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4971.6,
+      "text": "In a"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 4972.0,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 4972.3,
+      "text": "it's, it's insane. It actually it's like flipped because in Amsterdam there were a few people who were like full 100%, uh, on AI, and, uh, and it- the few of them, the re- the majority were like, \"Yeah, I'm dabbling into it, experimenting with it. It's still not really great.\" And in Texas it went the other way around. There are still people though who don't use AI. Can you believe that? There are these people on, on Reddit where they are like, and on Blue Sky, I don't, I don't go to Blue Sky anymore because I burned myself there once. I don't even open that shit anymore. But there are supposedly there are still people who are not using AI at all"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5012.6,
+      "text": "Yeah, yeah. And maybe even the people that say, \"Oh, this is AI slop,\" right? To whatever you post just because it has, you know, has been touched by AI. Uh, they may also use AI, they just don't tell you. But I think that, uh, it's, um, they're going to regret that probably. Um, or at least, like, the world is, is going to change fast and they're gonna, not gonna be able to catch up, and they're going to lose opportunities, uh, perhaps lose jobs. Like, a lot of jobs now, they require the use of AI, and rightfully so. I mean, like, if, if I had employees and they wouldn't use AI, I wouldn't have, uh, hired them in the first place or I would have fired them. Uh, I cannot have, like, you know, uh, maybe if it's a specific thing that you cannot do with AI, maybe the, the, uh, kitchen cleaner that doesn't use AI is fine."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5065.8,
+      "text": "But"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5066.3,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5066.8,
+      "text": "they're like, uh, if they're actually doing code or anything that can be done somehow in code, or is actually anything that is information-based, information knowledge, uh, and you don't use AI, well, uh, I think you're wasting your time"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5083.9,
+      "text": "I think it's not that you should mandate to use AI, but if you don't use AI, then you are not going to produce as much as the rest of the team. So it will be like you are not performing on the, on the expected level."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5095.6,
+      "text": "Ja"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5096.1,
+      "text": "that's why it's like you don't have to mandate to use AI, but if you have an expectation for someone to be on the same level as everybody else in- on the team, if you don't use AI, it's impossible these days"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5108.2,
+      "text": "Exactly"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5109.4,
+      "text": "maybe there are some superhumans, but I don't think so."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5113.5,
+      "text": "Yeah, no, I don't, I don't think you can't do this, uh, this fast"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5116.7,
+      "text": "I think it's a, it's a, it, it's a losing out on, on getting stuff done."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5124.1,
+      "text": "Absolutely"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5124.7,
+      "text": "how they do work at their workplace because how, how come nobody complains that you are much slower than you should be?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5133.2,
+      "text": "Yeah. Um, I think also the reasons that they put on like, \"Oh, AI produces slop.\" Uh, or it's, uh, \"We've seen it already,\" or, \"It's really bad,\" or whatever, whatever they say, I don't think they're really true. They're not based in reality. Like, AI doesn't produce that much slop anymore. In fact, actually I would think that what produces more slop is humans these days. Uh, if you've seen like PRs that were done like two years ago, right? Compared to PRs that are done now after Opus 5.5, uh, the quality is so much better. Even just the documentation itself, if you actually go ahead and read it is so much better. Uh, everything is, is just a high level, and it could come from what- whatever person."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5183.3,
+      "text": "It doesn't have to be the best programmer anymore that does, uh, actually good PR. Um, and how many programmers are actually that good, as good as Opus 5.5? I would say like the majority are inferior to Opus 5.5, and probably there's just a few, or, you know, even these few we will need to spend a lot of time, you know, uh, trying to make it better. Uh, whereas like you can get 100x output at a really high quality consistently. Even if you just say like, \"Find me all the issues,\" make no mistake, it's still much better than like what 90% of programmers would do, I think. So the real slop is, uh, is human slop these days."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5228.6,
+      "text": "Except for creative stuff"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5230.8,
+      "text": "I'm not as much should I agree on that, on the quality, but the speed for sure. It's, it's you, you cannot get as much done without AI in the same timeframe as with AI. And I think AI in the right hands is just, yeah, it's a superpower."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5248.6,
+      "text": "It's a game changer"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5249.7,
+      "text": "has it, so it's not a superpower anymore, but it just, uh, speeds you up insanely"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5255.6,
+      "text": "Yeah. Yeah, absolutely. I..."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5258.5,
+      "text": "cool? To have access to this and nobody else have access to this."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5263.7,
+      "text": "I know, yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5265.6,
+      "text": "How cool that would be"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5267.5,
+      "text": "Yeah. If I, if we think about the, um, superheroes, right, of the world, there are just, like, a few, and they have, like, that specific superpower, each one of them. Now it's this weird dystopian sci-fi that we're living in where everybody is a superhero. Uh, some of them, they don't use it. Some of them use it. Uh, you know, it's, it's a really strange novel we're living in. I think reality always is stranger than any, like, fantasy."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5297.4,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5297.9,
+      "text": "Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5299.0,
+      "text": "true. Yeah. Cool. Should we wrap this up? We are"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5302.7,
+      "text": "Sounds good"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5303.4,
+      "text": "than an hour."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5305.5,
+      "text": "Sounds good. It was a pleasure talking to you"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5307.8,
+      "text": "Likewise, we should catch up more often."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5310.5,
+      "text": "Absolutely"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5311.2,
+      "text": "meet. I should go to Berlin, but I'm still on the fence"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5314.5,
+      "text": "Please do. Uh, we're, uh, every second Tuesday of the month we have Berlin RB, so you're always welcome. Uh, there is Rosa, uh, Gutierrez and Hannah Aren- Aren- Ariancacova, I'm sorry for the pronunciation, um, from, uh, GitHub, um, that are speaking in January. And, uh, I mean, you're welcome just to coming in, but also, like, if you wanna speak, I think February is open. Uh, and then I'm gonna be at Tropical on Rails, hopefully RubyKaigi, uh, probably Rails World, and yeah, we'll see. I have not, uh, I've not done all my, my year plans yet"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5355.2,
+      "text": "Yeah. I, I wanna go to the Ruby Community Conference in Berlin."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5360.1,
+      "text": "Oh, great. Yeah, it's March"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5362.2,
+      "text": "and hopefully we'll have a meetup as well at the day before or"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5365.6,
+      "text": "We do. Yeah"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5367.3,
+      "text": "Nice. So then I could go to the meetup and the conference, and then, yeah. The Railsbridge for sure it's close. It's in Lisbon, so for me it's just in the neighborhood almost. Yeah, I know I'm not going to Brazil this t- this time, or maybe I will change my mind by then. Who knows? But I'm not planning at the moment. I really loved it last year, but it's a, it was a What's the te- Yeah, it's a 10-hour flight from Lisbon. It's very long."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5395.9,
+      "text": "Yeah. But I really wanna go to Brazil. Uh, I never been there, and the community there is so cool. Uh, ev- uh, yeah, my, a lot of my employees at, uh, my previous company, uh, were Brazilians. Uh, so I love working with them. It, it feels... Yeah, I don't know. Uh, there's just the enthusiasm, and it's, it's very similar to Italian nature, so I feel at home."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5421.0,
+      "text": "Yeah, southern people,"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5422.3,
+      "text": "Yeah, southern people."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5424.6,
+      "text": "Drinking and dancing and enjoying life and eating."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5428.9,
+      "text": "Yes,"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5429.9,
+      "text": "Not"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5430.2,
+      "text": "that would be great."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5431.1,
+      "text": "up in the north who are always working and not enjoying anything."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5435.4,
+      "text": "Well, there is no sun. There's nothing to enjoy."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5438.1,
+      "text": "True. Yeah, what else can you do, right, than work inside if you're up in"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5441.8,
+      "text": "I live in Berlin for, if people don't know."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5444.5,
+      "text": "Yeah. That's why you move to Berlin, right? Because you"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5446.6,
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5447.1,
+      "text": "on work. If"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5447.9,
+      "text": "yeah, and"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5448.9,
+      "text": "of Italy, good luck staying indoors, right?"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5453.2,
+      "text": "the thing is you can enjoy work and also en- do it in a nicer place."
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5458.4,
+      "text": "True."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5459.0,
+      "text": "Yeah. So I'm trying to do that. Let's see"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5461.5,
+      "text": "Cool. It was fun talk to you and, uh, hopefully cro- we are crossing paths somewhere"
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5466.7,
+      "text": "Ja, og også det jo"
+    },
+    {
+      "speaker": "Greg Molnar",
+      "t": 5469.0,
+      "text": "yep, and see you next time."
+    },
+    {
+      "speaker": "Carmine Paolino",
+      "t": 5471.3,
+      "text": "See you. Bye"
+    }
+  ]
+}
